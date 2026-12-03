@@ -1,6 +1,7 @@
 # Decision Table Testing
 ## Section of Code Being Tested
 - The note functionality of the application's calendar page.
+- The notes are being tested to ensure that existing database note entries are visible when they should be and that notes are not saved when they should not be.
 
 <br>
 

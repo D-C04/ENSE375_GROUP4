@@ -2,7 +2,12 @@
 This repository contains all files related to the ENSE 375 Fall 2026 group project
 
 ## REPORT.md
-This file contains the details of the technical project report.
+The [technical project report](REPORT.md) documents the Habit Tracker design problem, proposed solutions, implementation, and project management process.
+It provides the project context and describes the selected solution and development activities.
+
+## TESTING.md
+The [testing documentation](TESTING.md) describes the application's test sources and the testing techniques used to validate it.
+It includes coverage for boundary values, equivalence classes, integration, use cases, paths, data flow, state transition and decision-table testing.
 
 
 ## Project Documents

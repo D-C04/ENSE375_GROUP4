@@ -116,6 +116,49 @@ public class CalendarController {
         }
     }
 
+
+    @GetMapping("/api/calendar/tasks")
+public List<HabitTask> getTasks(HttpSession session) {
+    int userId = getUserId(session);   // same login check as your other endpoints
+
+    try {
+        List<HabitTask> habits = new ArrayList<>();
+        for (TaskModel task : taskInfoTable.getTasksByUserId(userId)) {
+            int taskId = taskInfoTable.getTaskId(userId, task.getTaskName());
+
+            String unit = task.getTaskUnit();
+            String duration = (unit.equals("min") || unit.equals("hr"))
+                    ? task.getTaskGoalAmount() + " " + unit
+                    : "30 min";   // tasks created without a duration are stored as "time"
+
+            habits.add(new HabitTask(
+                    taskId,
+                    task.getTaskName(),
+                    parseStoredDate(task.getStartDate()).toString(),  // MM-dd-uuuu -> YYYY-MM-DD
+                    parseStoredDate(task.getEndDate()).toString(),
+                    duration,
+                    displayTimeOfDay(task.getTimeOfDay())));
+        }
+        return habits;
+    } catch (SQLException exception) {
+        throw databaseError(exception);
+    }
+}
+public record HabitTask(
+        int taskId,
+        String taskName,
+        String startDate,
+        String endDate,
+        String duration,
+        String timeOfDay) {
+}
+
+// The database stores "all day", but the page's radio buttons use "All day"
+private static String displayTimeOfDay(String timeOfDay) {
+    if (timeOfDay == null || timeOfDay.isEmpty()) return timeOfDay;
+    return Character.toUpperCase(timeOfDay.charAt(0)) + timeOfDay.substring(1);
+}
+
     @PostMapping("/api/calendar/tasks")
     public CalendarTask createTask(@RequestBody CreateTaskRequest request, HttpSession session) {
         int userId = getUserId(session);
@@ -272,7 +315,9 @@ public class CalendarController {
         if (request == null || request.taskName() == null || request.taskName().isBlank()) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Task name is required.");
         }
-
+        if (request.taskName().trim().length() > 60) {   // NEW if statement to handle length of task input characters
+        throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Task name must be 60 characters or fewer.");
+    }
         LocalDate startDate;
         LocalDate endDate;
         if (request.date() != null && request.startDate() == null && request.endDate() == null) {

@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calendar | Habit Tracker</title>
-    <link rel="stylesheet" href="/css/style.css">
     <link rel="stylesheet" href="/css/styleCalendar.css">
 </head>
 <body class="calendar-page">
@@ -16,6 +15,9 @@
             <a href="/calendar" aria-current="page">Calendar</a>
             <a href="/statistics">Statistics</a>
             <a href="/profile">Profile</a>
+            <form method="post" action="/logout" class="profile-nav-logout">
+                <button type="submit">Log Out</button>
+            </form>
         </nav>
         <span class="profile-user-icon" aria-hidden="true"></span>
     </header>

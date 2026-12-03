@@ -17,7 +17,7 @@ src/test/java/com/example/
     │   ├── DiagramsAndTables/
     │   │   ├── PathTesting.png
     │   │   ├── data-flow-CFG.jpg
-    │   │   ├── decision-table.jpg
+    │   │   └── descision-table.jpg
     │   ├── BoundaryValueAnalysis.md
     │   ├── DataFlowTesting.md
     │   ├── DecisionTableTesting.md
@@ -54,5 +54,10 @@ The [Tests folder](Codebase/habit-tracker/src/test/java/com/example/Tests) conta
 - [BoundaryValueAnalysis.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/BoundaryValueAnalysis.md) — documents boundary requirements, cases, and results.
 - [EquivalenceClassCoverage.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/EquivalenceClassCoverage.md) — documents equivalence partitions and coverage.
 - [IntegrationCoverage.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/IntegrationCoverage.md) — documents integrated components and workflows.
+- [DataFlowTesting.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DataFlowTesting.md) — documents all-definition-all-use coverage for the statistics streak calculation.
+- [DecisionTableTesting.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DecisionTableTesting.md) — documents decision-table rules and manual validation cases for calendar notes.
+- [UseCaseCoverage.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/UseCaseCoverage.md) — documents end-to-end account, profile, calendar, and statistics use cases.
 - [PathTesting.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/PathTesting.md) — documents signup control-flow paths and prime paths.
-- [PathTesting.png](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/PathTesting.png) — shows the signup function control-flow graph.
+- [PathTesting.png](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/PathTesting.png) — shows the signup function control-flow graph.
+- [data-flow-CFG.jpg](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/data-flow-CFG.jpg) — shows the control-flow graph for the statistics streak calculation.
+- [descision-table.jpg](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/descision-table.jpg) — shows the conditions and actions for calendar note decision-table testing.

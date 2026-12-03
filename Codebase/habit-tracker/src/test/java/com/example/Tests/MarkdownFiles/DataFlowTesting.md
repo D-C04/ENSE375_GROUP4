@@ -1,6 +1,6 @@
 # Data Flow Testing
 ## Section of Code Being Tested
-- The [calculateStreak()](../../../../../main/java/com/example/StatisticsController.java#L120-L141) method in StatisticsController.java
+- The [calculateStreak()](../../../../../../main/java/com/example/StatisticsController.java#L120-L141) method in StatisticsController.java
 
 <br>
 

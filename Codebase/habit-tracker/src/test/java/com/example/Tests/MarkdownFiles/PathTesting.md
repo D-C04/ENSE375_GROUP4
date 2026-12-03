@@ -17,7 +17,7 @@ When a user signs up they are asked to provide a username and password which bot
     + Mark paths that end at the end node with “!” 
     + Mark paths that start and end at the same node with “*”
 
-![Screenshot of the graph](PathTesting.png)
+![Screenshot of the graph](DiagramsAndTables/PathTesting.png)
 Figure 1: Control Flow Graph of signup function
 
 

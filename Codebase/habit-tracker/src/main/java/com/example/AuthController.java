@@ -21,7 +21,7 @@ public class AuthController {
         return "redirect:/login";
     }
 
-    // ---------- Login ----------
+    //login methods: should redirect user to the dashboard page
 
     @GetMapping("/login")
     public String loginPage(HttpSession session) {
@@ -42,7 +42,7 @@ public class AuthController {
         return "redirect:/login?error";
     }
 
-    // ---------- Sign up ----------
+    //signup should redirect user to sign in page
 
     @GetMapping("/signup")
     public String signupPage() {
@@ -59,7 +59,7 @@ public String signup(@RequestParam String username,
     return "redirect:/signup?error";
 }
 
-    // ---------- Dashboard (protected) ----------
+    
 
     @GetMapping("/dashboard")
     public String dashboard(HttpSession session, Model model) {
@@ -81,7 +81,7 @@ public String signup(@RequestParam String username,
         return "forward:/Statistics.html";
     }
 
-    // ---------- Logout ----------
+    //logging out redirects user to login page
 
     @PostMapping("/logout")
     public String logout(HttpSession session) {

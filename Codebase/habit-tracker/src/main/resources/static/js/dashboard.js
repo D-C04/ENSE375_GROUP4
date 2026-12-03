@@ -1,12 +1,14 @@
 var TIMES = ["All day", "Morning", "Evening"];
-var KEY = "habit-maker";
+var DEFAULT_DURATION = "30 min";
+
+// Tasks live on the server (database), tied to the logged-in user.
+// Remove the old browser-wide copy so one user's tasks never leak to another.
+try { localStorage.removeItem("habit-maker"); } catch (e) {}
 
 var habits = [];
-try { habits = JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { habits = []; }
-
-function save() {
-  try { localStorage.setItem(KEY, JSON.stringify(habits)); } catch (e) {}
-}
+var editingId = null;
+var today = new Date();
+var later = new Date(Date.now() + 30 * 864e5);
 
 function buildChips(containerId, group, values, labelFn) {
   var box = document.getElementById(containerId);
@@ -15,18 +17,15 @@ function buildChips(containerId, group, values, labelFn) {
     label.className = "chip";
     label.innerHTML = '<input type="radio" name="' + group + '" value="' + v + '"' + (i === 0 ? " checked" : "") + '><span></span>';
     label.querySelector("span").textContent = labelFn ? labelFn(v) : v;
-    //if (group === "icon") label.title = "Icon " + (i + 1);
     box.appendChild(label);
   });
 }
 buildChips("times", "time", TIMES);
-//buildChips("icons", "icon", ICONS);
 
 function iso(d) {
   return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") +
     "-" + String(d.getDate()).padStart(2, "0");
 }
-var today = new Date(), later = new Date(Date.now() + 30 * 864e5);
 document.getElementById("start").value = iso(today);
 document.getElementById("end").value = iso(later);
 
@@ -35,8 +34,60 @@ function fmt(dateStr) {
   return d.toLocaleDateString(undefined, { month: "short", day: "numeric" });
 }
 
+function showError(message) {
+  document.getElementById("error").textContent = message || "";
+}
 
- function render() {
+// ---------- Server communication ----------
+
+async function sendTaskRequest(url, method, body) {
+  var response = await fetch(url, {
+    method: method,
+    headers: { "Content-Type": "application/json" },
+    body: body == null ? undefined : JSON.stringify(body)
+  });
+  if (!response.ok) throw new Error("Request failed (" + response.status + ").");
+  return method === "POST" ? response.json() : null;
+}
+
+function taskPayload(data) {
+  return {
+    taskName: data.name,
+    startDate: data.start,
+    endDate: data.end,
+    duration: data.duration,
+    timeOfDay: data.time
+  };
+}
+
+// Loads ONLY the logged-in user's tasks from the server.
+async function loadHabits() {
+  try {
+    var response = await fetch("/api/calendar/tasks");
+    if (!response.ok) throw new Error("Unable to load tasks (" + response.status + ").");
+    var tasks = await response.json();
+    habits = tasks.map(function (t) {
+      return {
+        id: t.taskId,
+        serverId: t.taskId,
+        name: t.taskName,
+        start: t.startDate,
+        end: t.endDate,
+        duration: t.duration || DEFAULT_DURATION, // duration is not stored in the DB yet
+        time: t.timeOfDay
+      };
+    });
+    showError("");
+  } catch (e) {
+    habits = [];
+    showError(e.message);
+  }
+  render();
+}
+
+// ---------- Rendering ----------
+
+function render() {
   var list = document.getElementById("list");
   list.innerHTML = "";
   if (habits.length === 0) {
@@ -76,73 +127,44 @@ function fmt(dateStr) {
 function removeHabit(id, el) {
   el.classList.add("leaving");
   setTimeout(function () {
-    habits = habits.filter(function (h) { 
-        return h.id !== id; 
-    });
-    save();
-    if (editingId === id) 
-        resetForm(); 
+    habits = habits.filter(function (h) { return h.id !== id; });
+    if (editingId === id) resetForm();
     else render();
   }, 250);
 }
 
-function taskPayload(data) {
-  return {
-    taskName: data.name,
-    startDate: data.start,
-    endDate: data.end,
-    duration: data.duration,
-    timeOfDay: data.time
-  };
-}
-
-async function sendTaskRequest(url, method, body) {
-  var response = await fetch(url, {
-    method: method,
-    headers: { "Content-Type": "application/json" },
-    body: body == null ? undefined : JSON.stringify(body)
-  });
-  if (!response.ok) throw new Error("Unable to save task (" + response.status + ").");
-  return method === "POST" ? response.json() : null;
-}
+// ---------- Actions (server first, UI only changes on success) ----------
 
 async function completeHabit(habit, element) {
-  var error = document.getElementById("error");
-  error.textContent = "";
+  showError("");
   try {
-    if (habit.serverId != null) {
-      await sendTaskRequest(
-        "/api/calendar/tasks/" + encodeURIComponent(habit.serverId) +
-          "/completion?date=" + encodeURIComponent(iso(new Date())),
-        "PUT",
-        { completed: true }
-      );
-    }
+    await sendTaskRequest(
+      "/api/calendar/tasks/" + encodeURIComponent(habit.serverId) +
+        "/completion?date=" + encodeURIComponent(iso(new Date())),
+      "PUT",
+      { completed: true }
+    );
     removeHabit(habit.id, element);
   } catch (requestError) {
-    error.textContent = requestError.message;
+    showError(requestError.message);
   }
 }
 
 async function deleteHabit(habit, element) {
-  var error = document.getElementById("error");
-  error.textContent = "";
+  showError("");
   try {
-    if (habit.serverId != null) {
-      await sendTaskRequest(
-        "/api/calendar/tasks/" + encodeURIComponent(habit.serverId),
-        "DELETE",
-        null
-      );
-    }
+    await sendTaskRequest(
+      "/api/calendar/tasks/" + encodeURIComponent(habit.serverId),
+      "DELETE",
+      null
+    );
     removeHabit(habit.id, element);
   } catch (requestError) {
-    error.textContent = requestError.message;
+    showError(requestError.message);
   }
 }
 
-
-var editingId = null;
+// ---------- Form ----------
 
 function setRadio(group, value) {
   document.querySelectorAll('input[name="' + group + '"]').forEach(function (r) {
@@ -159,7 +181,7 @@ function startEdit(h) {
   setRadio("time", h.time);
   document.getElementById("submit-btn").textContent = "Save changes";
   document.getElementById("cancel-btn").hidden = false;
-  document.getElementById("error").textContent = "";
+  showError("");
   render();
   document.getElementById("habit-form").scrollIntoView({ block: "nearest" });
   document.getElementById("name").focus();
@@ -170,27 +192,27 @@ function resetForm() {
   document.getElementById("name").value = "";
   document.getElementById("start").value = iso(today);
   document.getElementById("end").value = iso(later);
-  document.getElementById("duration").value = "30 min";
+  document.getElementById("duration").value = DEFAULT_DURATION;
   setRadio("time", TIMES[0]);
   document.getElementById("submit-btn").textContent = "Create habit";
   document.getElementById("cancel-btn").hidden = true;
-  document.getElementById("error").textContent = "";
+  showError("");
   render();
 }
 
 document.getElementById("cancel-btn").addEventListener("click", resetForm);
+
 document.getElementById("habit-form").addEventListener("submit", async function (e) {
   e.preventDefault();
   var name = document.getElementById("name").value.trim();
   var start = document.getElementById("start").value;
   var end = document.getElementById("end").value;
-  var error = document.getElementById("error");
 
-  if (!name) { error.textContent = "Enter a habit name."; return; }
-  if (!start || !end) { error.textContent = "Choose a start and end date."; return; }
-  if (end < start) { error.textContent = "The end date must be on or after the start date."; return; }
-  error.textContent = "";
-
+  if (!name) { showError("Enter a habit name."); return; }
+  if (name.length > 100) { showError("Habit name must be 100 characters or fewer."); return; }
+  if (!start || !end) { showError("Choose a start and end date."); return; }
+  if (end < start) { showError("The end date must be on or after the start date."); return; }
+  showError("");
 
   var data = {
     name: name,
@@ -198,41 +220,34 @@ document.getElementById("habit-form").addEventListener("submit", async function 
     end: end,
     duration: document.getElementById("duration").value,
     time: document.querySelector('input[name="time"]:checked').value
-    //icon: document.querySelector('input[name="icon"]:checked').value
   };
 
   try {
     if (editingId != null) {
       var existing = habits.find(function (habit) { return habit.id === editingId; });
-      if (existing.serverId != null) {
-        await sendTaskRequest(
-          "/api/calendar/tasks/" + encodeURIComponent(existing.serverId),
-          "PUT",
-          taskPayload(data)
-        );
-        data.id = existing.id;
-        data.serverId = existing.serverId;
-      } else {
-        var savedTask = await sendTaskRequest("/api/calendar/tasks", "POST", taskPayload(data));
-        data.id = savedTask.taskId;
-        data.serverId = savedTask.taskId;
-      }
-      habits = habits.map(function (h) {
-        return h.id === editingId ? data : h;
-      });
-      save();
+      if (!existing) { showError("That task no longer exists."); resetForm(); return; }
+      await sendTaskRequest(
+        "/api/calendar/tasks/" + encodeURIComponent(existing.serverId),
+        "PUT",
+        taskPayload(data)
+      );
+      data.id = existing.id;
+      data.serverId = existing.serverId;
+      habits = habits.map(function (h) { return h.id === editingId ? data : h; });
       resetForm();
     } else {
       var createdTask = await sendTaskRequest("/api/calendar/tasks", "POST", taskPayload(data));
       data.id = createdTask.taskId;
       data.serverId = createdTask.taskId;
       habits.push(data);
-      save();
       render();
       document.getElementById("name").value = "";
     }
   } catch (requestError) {
-    error.textContent = requestError.message;
+    showError(requestError.message);
   }
 });
-render();
+
+// Initial load comes from the server, not the browser.
+
+loadHabits();

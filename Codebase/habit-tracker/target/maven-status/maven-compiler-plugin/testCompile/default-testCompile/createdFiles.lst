@@ -1,0 +1,11 @@
+<<<<<<< HEAD
+=======
+com\example\StatisticsControllerTests.class
+com\example\NoteTableTests.class
+com\example\UserTableTests.class
+com\example\CalendarControllerTests.class
+com\example\TaskLogTableTests.class
+com\example\TaskInfoTableTests.class
+com\example\DatabaseSetupTests.class
+com\example\ProfileControllerTests.class
+>>>>>>> 156ce9f5050d31f1006c59f64bff828cab1f26d1

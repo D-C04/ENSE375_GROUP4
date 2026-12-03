@@ -31,7 +31,7 @@
 | Variable | DU Pairs |
 | :--- | :---: |
 | today | (1, 4) |
-| earliestStartDate | (1, (2, 3)), (1, (2, 4)), (1, (5, 6)), (1, (5, 7)) |
+| earliestStartDate | (1, (2, 3)) , (1, (2, 4)) , (1, (5, 6)) , (1, (5, 7)) |
 | scheduledTasksByDate | 1 |
 | completedTasksByDate | 1 |
 | streak | 4, 11 |

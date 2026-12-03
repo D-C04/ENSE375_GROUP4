@@ -117,7 +117,7 @@ public class StatisticsController {
         }
     }
 
-    private static int calculateStreak(
+    static int calculateStreak(
             LocalDate today,
             LocalDate earliestStartDate,
             Map<LocalDate, Integer> scheduledTasksByDate,

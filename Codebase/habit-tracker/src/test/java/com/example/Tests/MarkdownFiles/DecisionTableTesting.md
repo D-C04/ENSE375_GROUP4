@@ -10,14 +10,11 @@ Figure 1: Decision Table
 
 <br>
 
-
-
-<br>
-
 ## Test Requirements
-
+The actions corresponding to every rule must be verified for proper system behaviour.
 
 <br>
-
 
 ## Tests and Test cases
+The actions described in the decision table involve UI and database changes, some of which would be difficult to create JUnit tests for.\
+Most of the test cases were, therefore, validated manually.

@@ -68,7 +68,7 @@
 ## Tests and Test cases
 | Test Path | Expected Output | Location of Test | 
 | :--- | :---: | :---: | 
-| 1 | 2 | [Jump to Section](../StatisticsControllerTests.java#void-CalculateStreak_ThreeDaysTwoMostRecentComplete_2) |
+| 1 | 2 | [SatisticsControllerTests.java: CalculateStreak_ThreeDaysTwoMostRecentComplete_2](../../StatisticsControllerTests.java#void-CalculateStreak_ThreeDaysTwoMostRecentComplete_2) |
 | 2 | 1 | None | 
 | 3 | 1 | 7 |
 | 4 | 1 | None | 

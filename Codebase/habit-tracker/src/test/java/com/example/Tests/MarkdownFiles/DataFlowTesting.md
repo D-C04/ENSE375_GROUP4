@@ -68,8 +68,8 @@
 ## Tests and Test cases
 | Test Path | Expected Output | Location of Test | 
 | :--- | :---: | :---: | 
-| 1 | 2 | [StatisticsControllerTests.java: CalculateStreak_ThreeDaysTwoMostRecentComplete_2()](../../StatisticsControllerTests.java#L127) |
-| 2 | 1 | [StatisticsControllerTests.java: CalculateStreak_TwoRecentDaysNoTasksThirdDayComplete_1()](../../StatisticsControllerTests.java#void-CalculateStreak_TwoRecentDaysNoTasksThirdDayComplete_1) | 
-| 3 | 0 | [StatisticsControllerTests.java: CalculateStreak_FailedToCompleteAllTasksForQueryDay_0()](../../StatisticsControllerTests.java#void-CalculateStreak_FailedToCompleteAllTasksForQueryDay_0) |
-| 4 | 0 | [StatisticsControllerTests.java: CalculateStreak_NoTasksBeforeQueryDate_0()](../../StatisticsControllerTests.java#void-CalculateStreak_NoTasksBeforeQueryDate_0) | 
-| 5 | 0 | [StatisticsControllerTests.java: CalculateStreak_EarliestStartDateIsNull_0()](../../StatisticsControllerTests.java#void-CalculateStreak_EarliestStartDateIsNull_0) |
+| 1 | 2 | [StatisticsControllerTests.java: CalculateStreak_ThreeDaysTwoMostRecentComplete_2()](../../StatisticsControllerTests.java#L76-L101) |
+| 2 | 1 | [StatisticsControllerTests.java: CalculateStreak_TwoRecentDaysNoTasksThirdDayComplete_1()](../../StatisticsControllerTests.java#L103-L121) | 
+| 3 | 0 | [StatisticsControllerTests.java: CalculateStreak_FailedToCompleteAllTasksForQueryDay_0()](../../StatisticsControllerTests.java#L123-L141) |
+| 4 | 0 | [StatisticsControllerTests.java: CalculateStreak_NoTasksBeforeQueryDate_0()](../../StatisticsControllerTests.java#L143-L158) | 
+| 5 | 0 | [StatisticsControllerTests.java: CalculateStreak_EarliestStartDateIsNull_0()](../../StatisticsControllerTests.java#L160-L173) |

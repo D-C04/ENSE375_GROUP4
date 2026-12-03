@@ -11,7 +11,7 @@ Figure 1: Decision Table
 <br>
 
 ## Test Requirements
-The actions corresponding to every rule must be verified for proper system behaviour.
+The actions corresponding to every rule must be validated for proper system behaviour.
 
 <br>
 

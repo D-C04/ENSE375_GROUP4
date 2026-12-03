@@ -15,7 +15,7 @@
 
 
 ## Variables, Definitions, and Uses
-| Variable | Def Node | Use Node | Use Edge |
+| Variable | Defined at Node | Used at Node | Used at Edge |
 | :--- | :---: | :---: | :---: |
 | today | 1 | 4 | None |
 | earliestStartDate | 1 | None | (2, 3), (2, 4), (5, 6), (5, 7) |
@@ -26,5 +26,16 @@
 | scheduledTasks | 7 | None | (7, 8), (7, 9), (8, 10), (8, 11) |
 
 <br>
+
+## DU Pairs
+| Variable | DU Pairs |
+| :--- | :---: |
+| today | (1, 4) |
+| earliestStartDate | (1, (2, 3)) |
+| scheduledTasksByDate | 1 |
+| completedTasksByDate | 1 |
+| streak | 4, 11 |
+| date | 4, 12 |
+| scheduledTasks | 7 |
 
 ## Test Requirements for All-DU-Paths Coverage

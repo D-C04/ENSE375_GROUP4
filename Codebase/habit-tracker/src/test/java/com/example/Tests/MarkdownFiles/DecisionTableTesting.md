@@ -7,7 +7,7 @@
 
 ## Decision Table
 ![Decision Table](DiagramsAndTables/descision-table.jpg)
-Figure 1: Decision Table
+Figure 1: Decision Table - shows the condition and action stubs, combinations rules, and their corresponding actions
 
 <br>
 

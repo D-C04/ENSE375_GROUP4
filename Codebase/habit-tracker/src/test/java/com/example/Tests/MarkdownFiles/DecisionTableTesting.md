@@ -19,20 +19,20 @@ The actions corresponding to each of the 9 rules must be validated for proper sy
 The actions described in the decision table involve UI and database changes, some of which would be difficult to create JUnit tests for.\
 Most of the test cases were, therefore, validated manually with UI and database checks.
 
-# Rule 1
+### Rule 1
 
-# Rule 2
+### Rule 2
 
-# Rule 3
+### Rule 3
 
-# Rule 4
+### Rule 4
 
-# Rule 5
+### Rule 5
 
-# Rule 6
+### Rule 6
 
-# Rule 7
+### Rule 7
 
-# Rule 8
+### Rule 8
 
-# Rule 9
+### Rule 9

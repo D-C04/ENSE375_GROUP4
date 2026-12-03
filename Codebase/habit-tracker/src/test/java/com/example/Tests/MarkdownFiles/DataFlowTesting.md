@@ -59,7 +59,7 @@ The test paths below traverse every single required path.
 ## Tests and Test cases
 The tests are placed inside StatisticsControllerTests.java and not a separate data flow testing file because the method being tested is package private to java/com/example and inaccessible from the MarkdownFiles directory.
 
-| Test Path | Input | Expected Output | Test Output |Location of Test | 
+| Test Path | Input | Expected Output | Actual Output |Location of Test | 
 | :---: | :---: | :---: | :---: | :---: | 
 | 1 | today = 2026-01-20, <br> earliestStartDate = 2026-01-18, <br> scheduledTasksByDate = {Jan 20: 4, Jan 19: 4, Jan 18: 4}, <br> completedTasksByDate = {Jan 20: 4, Jan 19: 4, Jan 18: 2} | 2 | 2 | [StatisticsControllerTests.java: CalculateStreak_ThreeDaysTwoMostRecentComplete_2()](../../StatisticsControllerTests.java#L76-L101) |
 | 2 | today = 2026-01-20, <br> earliestStartDate = 2026-01-18, <br> scheduledTasksByDate = {Jan 18: 4}, <br> completedTasksByDate = {Jan 18: 4} | 1 | 1 | [StatisticsControllerTests.java: CalculateStreak_TwoRecentDaysNoTasksThirdDayComplete_1()](../../StatisticsControllerTests.java#L103-L121) | 

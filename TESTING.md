@@ -1,0 +1,53 @@
+# Testing Documentation
+
+The application test suite is located in the [test source folder](Codebase/habit-tracker/src/test/java/com/example).
+
+```text
+src/test/java/com/example/
+├── CalendarControllerTests.java
+├── DatabaseSetupTests.java
+├── NoteTableTests.java
+├── ProfileControllerTests.java
+├── StatisticsControllerTests.java
+├── TaskInfoTableTests.java
+├── TaskLogTableTests.java
+├── UserTableTests.java
+└── Tests/
+    ├── MarkdownFiles/
+    │   ├── DiagramsAndTables/
+    │   │   ├── PathTesting.png
+    │   ├── BoundaryValueAnalysis.md
+    │   ├── EquivalenceClassCoverage.md
+    │   ├── IntegrationCoverage.md
+    │   ├── PathTesting.md
+    └── TestFiles/
+        ├── BoundaryValueTest.java
+        ├── EquivalenceClassTests.java
+        ├── IntegrationTests.java
+        └── UseCaseTests.java
+```
+
+## Test Sources
+
+- [CalendarControllerTests.java](Codebase/habit-tracker/src/test/java/com/example/CalendarControllerTests.java) — tests calendar task, completion, and note operations.
+- [DatabaseSetupTests.java](Codebase/habit-tracker/src/test/java/com/example/DatabaseSetupTests.java) — tests database connections and application table setup.
+- [NoteTableTests.java](Codebase/habit-tracker/src/test/java/com/example/NoteTableTests.java) — tests note creation, lookup, updates, deletion, and uniqueness.
+- [ProfileControllerTests.java](Codebase/habit-tracker/src/test/java/com/example/ProfileControllerTests.java) — tests profile viewing and account update behavior.
+- [StatisticsControllerTests.java](Codebase/habit-tracker/src/test/java/com/example/StatisticsControllerTests.java) — tests statistics and habit-completion calculations.
+- [TaskInfoTableTests.java](Codebase/habit-tracker/src/test/java/com/example/TaskInfoTableTests.java) — tests task persistence and retrieval.
+- [TaskLogTableTests.java](Codebase/habit-tracker/src/test/java/com/example/TaskLogTableTests.java) — tests task completion logging and queries.
+- [UserTableTests.java](Codebase/habit-tracker/src/test/java/com/example/UserTableTests.java) — tests user persistence, lookup, updates, and deletion.
+
+## Testing Techniques
+
+The [Tests folder](Codebase/habit-tracker/src/test/java/com/example/Tests) contains focused technique-based suites and their documentation:
+
+- [BoundaryValueTest.java](Codebase/habit-tracker/src/test/java/com/example/Tests/TestFiles/BoundaryValueTest.java) — exercises minimum, nominal, maximum, and out-of-range boundary values.
+- [EquivalenceClassTests.java](Codebase/habit-tracker/src/test/java/com/example/Tests/TestFiles/EquivalenceClassTests.java) — verifies valid and invalid equivalence partitions.
+- [IntegrationTests.java](Codebase/habit-tracker/src/test/java/com/example/Tests/TestFiles/IntegrationTests.java) — verifies interactions among controllers, services, and the SQLite database.
+- [UseCaseTests.java](Codebase/habit-tracker/src/test/java/com/example/Tests/TestFiles/UseCaseTests.java) — verifies complete account, profile, calendar, and statistics use cases.
+- [BoundaryValueAnalysis.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/BoundaryValueAnalysis.md) — documents boundary requirements, cases, and results.
+- [EquivalenceClassCoverage.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/EquivalenceClassCoverage.md) — documents equivalence partitions and coverage.
+- [IntegrationCoverage.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/IntegrationCoverage.md) — documents integrated components and workflows.
+- [PathTesting.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/PathTesting.md) — documents signup control-flow paths and prime paths.
+- [PathTesting.png](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/PathTesting.png) — shows the signup function control-flow graph.

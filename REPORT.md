@@ -13,6 +13,8 @@
 
 ## Table of Contents
 
+### 1 ...Introduction
+
 ### 2 ...Design Problem
 - 2.1 Problem Definition
 - 2.2 Design Requirements  
@@ -34,6 +36,21 @@
 - 4.6 Meeting 6 : Complete MVCs, Discuss Implementation and GitHub Update
 
 ### 5 ...Project Management
+
+### 6 ...Conclusion and Future Work
+ 
+### 7 ...References
+•	Use the IEEE reference style.
+•	Do not put any reference if it is not cited in the text. 
+
+### 8 ...Apendix
+
+# 1. Introduction
+
+The Habit Tracker is a web application that helps users adopt and maintain habits by organizing tasks, recording daily completions, and presenting progress through statistics and dashboards. The design addresses the difficulty of balancing hobbies and everyday responsibilities by combining account management, calendar-based habit scheduling, notes, and completion tracking in one accessible interface.
+
+The project compares several design options and uses an MVC architecture with a database-backed implementation to improve modularity and testability. The remaining sections describe the design problem and requirements, evaluate the candidate solutions, explain the team's work and project management, and summarize the final implementation and future opportunities.
+
 
 # 2.	Design Problem  
 ## 2.1	Problem Definition    
@@ -255,4 +272,8 @@ Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 
 Here is a link to our Gantt Chart which showcases the progress of our work:(https://1drv.ms/x/c/2547ef4451b03ad2/IQB8uDNAQz0YT7Q_k9PeiQKWARacsVqA9pwwGyO-VtNzUmY?e=3EBakP)
 
+# 6. Conclusion and Future Work
 
+The project achieved the main design function of providing a complete habit-tracking workflow: users can register and authenticate, manage profile information, create and edit habits, track completions and notes on a calendar, and view progress statistics. The MVC architecture and the use of SQLite provide an implementation that separates application behavior from database operations and user interfaces. Testing requirements were addressed through JUnit unit, integration, and use-case tests, as well as boundary-value, equivalence-class, path, data-flow, state transition and decision-table coverage.
+
+The solution is limited by its localhost deployment, SQLite-based local storage, and the current scope of automated and manual testing. Future improvements should include deployment with a production database and secure remote hosting, stronger security and recovery mechanisms, reminders and notifications, mobile or responsive enhancements, and accessibility improvements. Additional automated testing for concurrency, larger datasets, failed database connections, and browser compatibility would further validate reliability and usability.

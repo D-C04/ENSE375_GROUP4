@@ -1,7 +1,7 @@
 <h1>Path Testing</h1>
 <line>
 
-For path testing, we decided to test the 'signUp' function that is under the UerAuth.java file. This aignup function is crucial to verify user credentails and testing if they meet the standard and requirements set by the designer. 
+For path testing, we decided to test the 'signUp' function that is under the UserAuth.java file. This aignup function is crucial to verify user credentails and testing if they meet the standard and requirements set by the designer. 
 
 When a user signs up they are asked to provide a username and password which both have to be longer than 8 characters. Username and password must be unique and not taken by other users. Email must also be unique and valid. The Path testing provided goes through all these possibilites and address the paths taken to each possibility. 
 

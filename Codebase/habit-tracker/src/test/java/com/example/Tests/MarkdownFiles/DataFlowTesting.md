@@ -6,11 +6,9 @@
 <br>
 
 ## Def-Use Control Flow Diagram
-< ------------ Link to image ------------ >
-<br>
-<br>
-<br>
-<br>
+![Data Flow Testing Control Flow Graph](DiagramsAndTables/data-flow-CFG.pdf)
+Figure 1: Control Flow Graph of calculateStreak() function
+
 <br>
 
 

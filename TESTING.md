@@ -16,10 +16,15 @@ src/test/java/com/example/
     ├── MarkdownFiles/
     │   ├── DiagramsAndTables/
     │   │   ├── PathTesting.png
+    │   │   ├── data-flow-CFG.jpg
+    │   │   ├── decision-table.jpg
     │   ├── BoundaryValueAnalysis.md
+    │   ├── DataFlowTesting.md
+    │   ├── DecisionTableTesting.md
     │   ├── EquivalenceClassCoverage.md
     │   ├── IntegrationCoverage.md
     │   ├── PathTesting.md
+    │   ├── UseCaseCoverage.md
     └── TestFiles/
         ├── BoundaryValueTest.java
         ├── EquivalenceClassTests.java

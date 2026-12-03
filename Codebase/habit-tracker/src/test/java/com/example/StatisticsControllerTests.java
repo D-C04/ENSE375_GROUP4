@@ -72,57 +72,6 @@ class StatisticsControllerTests {
         assertEquals(67, statistics.activeTasks().get(1).completionFrequency());
     }
 
-    // Data Flow Test: Path - [1, 2, 3].
-    // earliestStartDate = null, so the method immediately 
-    // returns zero and does not reach the loop.
-    @Test
-    void CalculateStreak_EarliestStartDateIsNull_0() throws Exception {
-        LocalDate queryDate = LocalDate.of(2026, 1, 20);
-        LocalDate earliestStartDate = null;
-        Map<LocalDate, Integer> scheduledTasksByDate = new HashMap<>();
-        Map<LocalDate, Integer> completedTasksByDate = new HashMap<>();
-
-        int streak = StatisticsController.calculateStreak(queryDate, earliestStartDate, scheduledTasksByDate, completedTasksByDate);
-
-        assertEquals(0, streak);
-    }
-
-    // Data Flow Test: Path - [1, 2, 4, 5, 6].
-    // There exists no active tasks before the query date, so the loop 
-    // condition is immediately false and a streak of zero is returned.
-    @Test
-    void CalculateStreak_NoTasksBeforeQueryDate_0() throws Exception {
-        LocalDate queryDate = LocalDate.of(2026, 1, 20);
-        LocalDate earliestStartDate = LocalDate.of(2026, 2, 22);
-        Map<LocalDate, Integer> scheduledTasksByDate = new HashMap<>();
-        Map<LocalDate, Integer> completedTasksByDate = new HashMap<>();
-
-        scheduledTasksByDate.put(earliestStartDate, 2);
-
-        int streak = StatisticsController.calculateStreak(queryDate, earliestStartDate, scheduledTasksByDate, completedTasksByDate);
-
-        assertEquals(0, streak);
-    }
-
-    // Data Flow Test: Path - [1, 2, 4, 5, 7, 8, 10, 6].
-    // The number of completed tasks for the query day does not equal the
-    // number of scheduled tasks for that day. So, the loop body is 
-    // accessed once with no repeats, streak does not increment, and the 
-    // break statement is executed. A streak of zero is returned.
-    @Test
-    void CalculateStreak_FailedToCompleteAllTasksForQueryDay_0() throws Exception {
-        LocalDate queryDate = LocalDate.of(2026, 1, 20);
-        LocalDate earliestStartDate = LocalDate.of(2026, 1, 20);
-        Map<LocalDate, Integer> scheduledTasksByDate = new HashMap<>();
-        Map<LocalDate, Integer> completedTasksByDate = new HashMap<>();
-
-        scheduledTasksByDate.put(earliestStartDate, 4);
-        completedTasksByDate.put(earliestStartDate, 2);
-
-        int streak = StatisticsController.calculateStreak(queryDate, earliestStartDate, scheduledTasksByDate, completedTasksByDate);
-
-        assertEquals(0, streak);
-    }
 
     // Data Flow Test: Path - [1, 2, 4, 5, 7, 8, 11, 12, 5, 7, 8, 11, 12, 5, 7, 8, 10, 6].
     // Three days worth of tasks exist with only the two most recent days being fully complete.
@@ -169,6 +118,58 @@ class StatisticsControllerTests {
         int streak = StatisticsController.calculateStreak(queryDate, queryDateMinus2, scheduledTasksByDate, completedTasksByDate);
 
         assertEquals(1, streak);
+    }
+
+    // Data Flow Test: Path - [1, 2, 4, 5, 7, 8, 10, 6].
+    // The number of completed tasks for the query day does not equal the
+    // number of scheduled tasks for that day. So, the loop body is 
+    // accessed once with no repeats, streak does not increment, and the 
+    // break statement is executed. A streak of zero is returned.
+    @Test
+    void CalculateStreak_FailedToCompleteAllTasksForQueryDay_0() throws Exception {
+        LocalDate queryDate = LocalDate.of(2026, 1, 20);
+        LocalDate earliestStartDate = LocalDate.of(2026, 1, 20);
+        Map<LocalDate, Integer> scheduledTasksByDate = new HashMap<>();
+        Map<LocalDate, Integer> completedTasksByDate = new HashMap<>();
+
+        scheduledTasksByDate.put(earliestStartDate, 4);
+        completedTasksByDate.put(earliestStartDate, 2);
+
+        int streak = StatisticsController.calculateStreak(queryDate, earliestStartDate, scheduledTasksByDate, completedTasksByDate);
+
+        assertEquals(0, streak);
+    }
+
+    // Data Flow Test: Path - [1, 2, 4, 5, 6].
+    // There exists no active tasks before the query date, so the loop 
+    // condition is immediately false and a streak of zero is returned.
+    @Test
+    void CalculateStreak_NoTasksBeforeQueryDate_0() throws Exception {
+        LocalDate queryDate = LocalDate.of(2026, 1, 20);
+        LocalDate earliestStartDate = LocalDate.of(2026, 2, 22);
+        Map<LocalDate, Integer> scheduledTasksByDate = new HashMap<>();
+        Map<LocalDate, Integer> completedTasksByDate = new HashMap<>();
+
+        scheduledTasksByDate.put(earliestStartDate, 2);
+
+        int streak = StatisticsController.calculateStreak(queryDate, earliestStartDate, scheduledTasksByDate, completedTasksByDate);
+
+        assertEquals(0, streak);
+    }
+
+    // Data Flow Test: Path - [1, 2, 3].
+    // earliestStartDate = null, so the method immediately 
+    // returns zero and does not reach the loop.
+    @Test
+    void CalculateStreak_EarliestStartDateIsNull_0() throws Exception {
+        LocalDate queryDate = LocalDate.of(2026, 1, 20);
+        LocalDate earliestStartDate = null;
+        Map<LocalDate, Integer> scheduledTasksByDate = new HashMap<>();
+        Map<LocalDate, Integer> completedTasksByDate = new HashMap<>();
+
+        int streak = StatisticsController.calculateStreak(queryDate, earliestStartDate, scheduledTasksByDate, completedTasksByDate);
+
+        assertEquals(0, streak);
     }
 
 

@@ -27,6 +27,7 @@
 
 <br>
 
+## Test Requirements 
 ## DU Pairs
 | Variable | DU Pairs |
 | :--- | :---: |
@@ -40,5 +41,13 @@
 
 <br>
 
-
-## Test Requirements for All-DU-Paths Coverage
+## Required Paths for All-DU-Paths Coverage
+| Variable | All-du-paths |
+| :--- | :---: |
+| today | (1, 4) |
+| earliestStartDate | (1, (2, 3)) , (1, (2, 4)) , (1, (5, 6)) , (1, (5, 7)) |
+| scheduledTasksByDate | (1, 7) |
+| completedTasksByDate | (1, (8, 10)) , (1, (8, 11)) |
+| streak | (4, 6) , (4, 11) , (11, 6) , (11, 11) |
+| date | (4, 7) , (4, 12) , (4, (5, 6)) , (4, (5, 7)) , (4, (8, 10)) , (4, (8, 11)) , (12, 7) , (12, 12) , (12, (5, 6)) , (12, (5, 7)) , (12, (8, 10)) , (12, (8, 11)) |
+| scheduledTasks | (7, (7, 8)) , (7, (7, 9)) , (7, (8, 10)) , (7, (8, 11)) |

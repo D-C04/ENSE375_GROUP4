@@ -13,7 +13,7 @@ The use case suite exercises complete user workflows through the application's c
 ## Account registration, login, dashboard, and logout
 
 **Use case test:** [accountUseCaseRegistersLogsInAndLogsOut](../TestFiles/UseCaseTests.java#L46-L59)  
-**Application:** [sign up and login](../../../../../../src/main/java/com/example/AuthController.java#L34-L71), [dashboard](../../../../../../src/main/java/com/example/AuthController.java#L62-L71), [logout](../../../../../../src/main/java/com/example/AuthController.java#L78-L82)
+**Application:** [sign up and login](../../../../../../../src/main/java/com/example/AuthController.java#L34-L71), [dashboard](../../../../../../../src/main/java/com/example/AuthController.java#L62-L71), [logout](../../../../../../../src/main/java/com/example/AuthController.java#L78-L82)
 
 | Steps | Description |
 |---|---|
@@ -31,7 +31,7 @@ The use case suite exercises complete user workflows through the application's c
 ## Profile view, update, and account deletion
 
 **Use case test:** [profileUseCaseViewsUpdatesAndDeletesAnAccount](../TestFiles/UseCaseTests.java#L61-L76)  
-**Application:** [profile loading](../../../../../../src/main/java/com/example/ProfileController.java#L29-L50), [profile update validation and persistence](../../../../../../src/main/java/com/example/ProfileController.java#L92-L145), [logout](../../../../../../src/main/java/com/example/ProfileController.java#L155-L169)
+**Application:** [profile loading](../../../../../../../src/main/java/com/example/ProfileController.java#L29-L50), [profile update validation and persistence](../../../../../../../src/main/java/com/example/ProfileController.java#L92-L145), [logout](../../../../../../../src/main/java/com/example/ProfileController.java#L155-L169)
 
 | Steps | Description |
 |---|---|
@@ -51,7 +51,7 @@ The use case suite exercises complete user workflows through the application's c
 ## Calendar habit creation, completion, note, and deletion
 
 **Use case test:** [calendarUseCaseCreatesEditsCompletesAndDeletesHabit](../TestFiles/UseCaseTests.java#L78-L103)  
-**Application:** [day and note retrieval](../../../../../../src/main/java/com/example/CalendarController.java#L84-L117), [habit creation](../../../../../../src/main/java/com/example/CalendarController.java#L119-L150), [habit update](../../../../../../src/main/java/com/example/CalendarController.java#L152-L184), [habit deletion](../../../../../../src/main/java/com/example/CalendarController.java#L186-L197), [completion](../../../../../../src/main/java/com/example/CalendarController.java#L199-L224)
+**Application:** [day and note retrieval](../../../../../../../src/main/java/com/example/CalendarController.java#L84-L117), [habit creation](../../../../../../../src/main/java/com/example/CalendarController.java#L119-L150), [habit update](../../../../../../../src/main/java/com/example/CalendarController.java#L152-L184), [habit deletion](../../../../../../../src/main/java/com/example/CalendarController.java#L186-L197), [completion](../../../../../../../src/main/java/com/example/CalendarController.java#L199-L224)
 
 | Steps | Description |
 |---|---|
@@ -71,7 +71,7 @@ The use case suite exercises complete user workflows through the application's c
 ## Statistics reporting after a habit is logged
 
 **Use case test:** [statisticsUseCaseReportsCompletionAfterHabitsAreLogged](../TestFiles/UseCaseTests.java#L105-L128)  
-**Application:** [statistics aggregation](../../../../../../src/main/java/com/example/StatisticsController.java#L35-L99)
+**Application:** [statistics aggregation](../../../../../../../src/main/java/com/example/StatisticsController.java#L35-L99)
 
 | Steps | Description |
 |---|---|
@@ -93,6 +93,6 @@ These controller tests cover individual user interactions against the test datab
 
 | Example | Application code | Existing test |
 |---|---|---|
-| View/edit a profile, validate and update details, delete an account, and log out | [Profile controller actions](../../../../../../src/main/java/com/example/ProfileController.java#L29-L169) | [Profile controller use cases](../../../../../../src/test/java/com/example/ProfileControllerTests.java#L36-L160) |
-| Add, complete, and view a habit with its note; manage its date range and deletion | [Calendar day and task actions](../../../../../../src/main/java/com/example/CalendarController.java#L84-L224) | [Calendar controller use cases](../../../../../../src/test/java/com/example/CalendarControllerTests.java#L38-L112) |
-| Review daily completion, streak, and active-task frequencies | [Statistics calculation](../../../../../../src/main/java/com/example/StatisticsController.java#L35-L99) | [Statistics calculation use case](../../../../../../src/test/java/com/example/StatisticsControllerTests.java#L42-L72) |
+| View/edit a profile, validate and update details, delete an account, and log out | [Profile controller actions](../../../../../../../src/main/java/com/example/ProfileController.java#L29-L169) | [Profile controller use cases](../../../../../../../src/test/java/com/example/ProfileControllerTests.java#L36-L160) |
+| Add, complete, and view a habit with its note; manage its date range and deletion | [Calendar day and task actions](../../../../../../../src/main/java/com/example/CalendarController.java#L84-L224) | [Calendar controller use cases](../../../../../../../src/test/java/com/example/CalendarControllerTests.java#L38-L112) |
+| Review daily completion, streak, and active-task frequencies | [Statistics calculation](../../../../../../../src/main/java/com/example/StatisticsController.java#L35-L99) | [Statistics calculation use case](../../../../../../../src/test/java/com/example/StatisticsControllerTests.java#L42-L72) |

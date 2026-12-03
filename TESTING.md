@@ -18,6 +18,7 @@ src/test/java/com/example/
     │   │   ├── PathTesting.png
     │   │   ├── data-flow-CFG.jpg
     │   │   ├── decision-table.jpg
+    |   |   ├── StateTransition.png
     │   ├── BoundaryValueAnalysis.md
     │   ├── DataFlowTesting.md
     │   ├── DecisionTableTesting.md
@@ -25,6 +26,7 @@ src/test/java/com/example/
     │   ├── IntegrationCoverage.md
     │   ├── PathTesting.md
     │   ├── UseCaseCoverage.md
+    │   ├── StateTransitionTest.md
     └── TestFiles/
         ├── BoundaryValueTest.java
         ├── EquivalenceClassTests.java
@@ -56,3 +58,5 @@ The [Tests folder](Codebase/habit-tracker/src/test/java/com/example/Tests) conta
 - [IntegrationCoverage.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/IntegrationCoverage.md) — documents integrated components and workflows.
 - [PathTesting.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/PathTesting.md) — documents signup control-flow paths and prime paths.
 - [PathTesting.png](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/PathTesting.png) — shows the signup function control-flow graph.
+- [StateTransitionTest.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/StateTransitionTest.md) — documents login state transitions in terms of user input and system response.
+- [StateTransition.png](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/StateTransition.png) — shows the state transition graph for login method.

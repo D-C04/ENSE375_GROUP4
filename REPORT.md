@@ -38,6 +38,10 @@
 - 4.4 Meeting 4 :  Discuss Possible Project Solutions
 - 4.5 Meeting 5 : Outline and Finalize Solutions
 - 4.6 Meeting 6 : Complete MVCs, Discuss Implementation and GitHub Update
+- 4.7 Meeting 7 : Complete MVCs, Discuss Implementation and GitHub Update
+- 4.8 Meeting 8 : Complete MVCs, Discuss Implementation and GitHub Update
+- 4.9 Meeting 9 : Complete MVCs, Discuss Implementation and GitHub Update
+- 4.10 Meeting 10 : Complete MVCs, Discuss Implementation and GitHub Update
 
 ### 5 ...Project Management
 
@@ -159,7 +163,7 @@ Our knowledge regarding software and use of technology stacks will be a great co
 
 # 3. Solution
 ### 3.1 ... Solution 1   
-<img width="1728" height="2304" alt="CAC47AC5-5163-43F3-B4BE-656F08470DD3" src="https://github.com/user-attachments/assets/a8695476-4cf7-4272-be9b-347a0d0b1c02" />
+<img width="1728" height="2304" alt="ense375_group-project_UML-class-diagram-sol1" src="https://github.com/user-attachments/assets/171c6b56-f2f9-4153-a473-52cd0e4ee843" />
 
 Solution 1 is a task tracker built with minimal features: users can add hobbies, mark daily completion, and view daily
 achievements. The layout relies on basic input validation and data storage. This prototype is simple and meets some feature requirements, but it is not very robust.  
@@ -184,7 +188,7 @@ Difficulties arise due to input classes not being properly defined
 This solution was functional but not test friendly enough to be used as a final solution.  
 
 ### 3.2 ... Solution 2  
-<img width="1728" height="2304" alt="994066D1-BF00-4308-B5EA-6F2151F5A9CD" src="https://github.com/user-attachments/assets/2ee200d8-346c-4e61-8871-7a4815f54d2a" /> 
+<img width="1728" height="2304" alt="ense375_group-project_UML-class-diagram-sol2" src="https://github.com/user-attachments/assets/6ce794ac-6759-4fcc-bd31-07df6166cae2" />
 
 Solution 2 is an enhanced task tracker design that allows for user validation, status and statistics tracking, an analytical dashboard and achievement tracking. Other functionalities include an edit and delete functionality.   
 
@@ -202,7 +206,9 @@ Solution 2 allows for dedicated modules dedicated to the status of user activiti
 Solution 2, however, still has deficiencies. Some dependiencies still exist between modules, such as logging activites, tracking progress and analytics.
 
 
-### 3.3 ... Final Solution  
+### 3.3 ... Final Solution 
+<img width="1728" height="2304" alt="umlDiagram_3" src="https://github.com/user-attachments/assets/55e1a637-692b-4ae2-a355-14b7bdd68e48" />
+
 <img width="958" height="721" alt="IMG_4785" src="https://github.com/user-attachments/assets/7098b792-552d-4edc-bc4c-0b5e475b65cb" />
 
 The final solution is outlined with MVC architecture and sufficiently addresses the deficiencies in both Solutions 1 and 2.  
@@ -345,7 +351,27 @@ Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 
 ## 4.7	...Meeting 7    
 
-Time: October 8, 2026 10:30 am to 11: 15 am  
+Time: November 16, 2026 10:00 am to 11: 15 am  
+Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
+| Team Member | Previous Task | Completion State | Next Task |
+|----------|----------|----------|----------|
+| Abrianna Primavera   | Complete Figma Design | In Progress  | Final Design Implementation and Testing |
+| Bushra Alkhateeb | Recreate UI  | In Progress  | Final Design Implementation and Testing |
+|  Deran Cross        |  Recreate UI | In Progress| Final Design Implementation and Testing | 
+
+## 4.7	...Meeting 8    
+
+Time: November 16, 2026 10:00 am to 11: 15 am  
+Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
+| Team Member | Previous Task | Completion State | Next Task |
+|----------|----------|----------|----------|
+| Abrianna Primavera   | Complete Figma Design | In Progress  | Final Design Implementation and Testing |
+| Bushra Alkhateeb | Recreate UI  | In Progress  | Final Design Implementation and Testing |
+|  Deran Cross        |  Recreate UI | In Progress| Final Design Implementation and Testing |
+
+## 4.8	...Meeting 9    
+
+Time: November 27, 2026 2:00 pm to 2:30 pm  
 Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 | Team Member | Previous Task | Completion State | Next Task |
 |----------|----------|----------|----------|
@@ -353,17 +379,7 @@ Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 | Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
 |  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
 
-## 4.8	...Meeting 8    
-
-Time: October 26, 2026 10:30 am to 11: 15 am  
-Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
-| Team Member | Previous Task | Completion State | Next Task |
-|----------|----------|----------|----------|
-| Abrianna Primavera   | Create MVC Diagram | Complete  | Final Design Implementation and Testing |
-| Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
-|  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
-
-## 4.9	...Meeting 9    
+## 4.9	...Meeting 10   
 
 Time: November 29, 2026 2:00 pm to 2:30 pm  
 Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
@@ -373,7 +389,7 @@ Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 | Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
 |  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
 
-## 4.10	...Meeting 10    
+## 4.10	...Meeting 11    
 
 Time: December 3, 2026 10:30 am to 11: 15 am  
 Agenda:  Final Test Push and GitHub Update

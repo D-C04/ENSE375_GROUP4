@@ -26,6 +26,9 @@ Follow the rule validation in the order below. Start at rule 1 and finish at rul
 <br>
 
 ## Tests and Test Cases
+
+The actions described in the decision table involve UI and database changes, some of which would be difficult to create JUnit tests for. Most of the test cases were, therefore, validated manually with UI and database checks
+
 | Rule | Steps | Expected Behaviour | Actual Behaviour| Relevant JUnit Tests | 
 | :---: | :---: | :---: | :---: | :---: | 
 | 1 | - Select the date: 2026-dec-3 <br> - Select the date: 2026-dec-2  | - Note box display for Dec 2: an empty note <br> - The db note table has zero entries | - Note box display for Dec 2: an empty note <br> - The db note table has zero entries| None | 

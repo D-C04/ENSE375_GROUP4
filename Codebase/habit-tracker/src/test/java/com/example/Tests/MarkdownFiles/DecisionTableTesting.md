@@ -43,5 +43,5 @@ Follow the rule validation in the order below. Start at rule 1 and finish at rul
 - Test 2: [AddNote_DuplicateIdsDiffDay_BothNotesInTable()](../../NoteTableTests.java#L175-L206)
     - Verifies that the first and second notes entered into the note table are added correctly. Makes sure the userIds, noteTexts, and noteDates are all correct.
 - Test 3: [AddNote_NoteAlreadyExistsForThatDay_DbIsUpdated()](../../NoteTableTests.java#L108-L148)
-    - Verifies that a note gets replaced when being resaved and that its noteID increments.
+    - Verifies that a note's text gets replaced when being resaved.
 

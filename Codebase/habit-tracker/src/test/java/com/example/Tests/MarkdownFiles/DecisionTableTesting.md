@@ -26,16 +26,22 @@ Follow the rule validation in the order below. Start at rule 1 and finish at rul
 <br>
 
 ## Tests and Test Cases
-| Rule | Steps | Expected Behaviour | Actual Behaviour| Locations of Relevant JUnit Tests | 
+| Rule | Steps | Expected Behaviour | Actual Behaviour| Relevant JUnit Tests | 
 | :---: | :---: | :---: | :---: | :---: | 
 | 1 | - Select the date: 2026-dec-3 <br> - Select the date: 2026-dec-2  | - Note box display for Dec 2: an empty note <br> - The db note table has zero entries | - Note box display for Dec 2: an empty note <br> - The db note table has zero entries| None | 
 | 2 | - Select the date: 2026-dec-3 <br> - Type "Note 1" into the note box <br> - Select the date: 2026-dec-2 <br> - Select the date: 2026-dec-3 | - Note box display for Dec 3: empty note <br> - Zero db note table entries exist for Dec 3 | - Note box display for Dec 3: empty note <br> - Zero db note table entries exist for Dec 3 | None | 
 | 3 | - Select the date: 2026-dec-3 | - Note box display for Dec 3: empty note | - Note box display for Dec 3: empty note | None | 
 | 4 | - Select the date: 2026-dec-3 <br> - Type "Note 1" into the note box <br> - Click off of the note box | - Note box display for Dec 3: "Note 1" <br> - Zero db note table entries exist for Dec 3 |  - Note box display for Dec 3: "Note 1" <br> - Zero db note table entries exist for Dec 3 | None | 
-| 5 | - Select the date: 2026-dec-4 <br> - Press the "Save Notes" button | - Note box display for Dec 4: an empty note <br> - There is now an empty entry in the db note table for Dec 4 with noteId = 1|  - Note box display for Dec 4: an empty note <br> - There is now an empty entry in the db note table for Dec 4 with noteId = 1| :---: | 
-| 6 | - Select the date: 2026-dec-5 <br> - Write "Note 2" into the note box <br> - Press the "Save Notes" button | - Note box display for Dec 5: "Note 2" <br> - db note table contains a Dec 5 entry containing the text "Note 2" with a noteID = 2 | - Note box display for Dec 5: "Note 2" <br> - db note table contains a Dec 5 entry containing the text "Note 2" with a noteID = 2| :---: | 
-| 7 | - Select the date: 2026-dec-6 <br> - Select the date: 2026-dec-5 | - Note box display for Dec 5: "Note 2" <br> - db note table contains a singular Dec 5 entry containing the text "Note 2" with a noteID = 2  | - Note box display for Dec 5: "Note 2" <br> - db note table contains a singular Dec 5 entry containing the text "Note 2" with a noteID = 2  | :---: | 
-| 8 | - Select the date: 2026-dec-5 <br> - Replace the existing note box text with "Note 3" <br> - Click off of the note box | - Note box display for Dec 5: "Note 3" <br> - The note table db entry for Dec 5 is "Note 2" with noteID = 2 | - Note box display for Dec 5: "Note 3" <br> - The note table db entry for Dec 5 is "Note 2" with noteID = 2 | :---: | 
-| 9 | - Select the date: 2026-dec-6 <br> - Select the date: 2026-dec-5 <br> - Press the "Save Notes" Button | - Note box display for Dec 5: "Note 2" <br> - There exists only one database entry for Dec 5 <br> - The note ID for Dec 5 = 3 | - Note box display for Dec 5: "Note 2" <br> - There exists only one database entry for Dec 5 <br> - The note ID for Dec 5 = 3  | :---: | 
+| 5 | - Select the date: 2026-dec-4 <br> - Press the "Save Notes" button | - Note box display for Dec 4: an empty note <br> - There is now an empty entry in the db note table for Dec 4 with noteId = 1|  - Note box display for Dec 4: an empty note <br> - There is now an empty entry in the db note table for Dec 4 with noteId = 1| Test 1 | 
+| 6 | - Select the date: 2026-dec-5 <br> - Write "Note 2" into the note box <br> - Press the "Save Notes" button | - Note box display for Dec 5: "Note 2" <br> - db note table contains a Dec 5 entry containing the text "Note 2" with a noteID = 2 | - Note box display for Dec 5: "Note 2" <br> - db note table contains a Dec 5 entry containing the text "Note 2" with a noteID = 2| Test 2 | 
+| 7 | - Select the date: 2026-dec-6 <br> - Select the date: 2026-dec-5 | - Note box display for Dec 5: "Note 2" <br> - db note table contains a singular Dec 5 entry containing the text "Note 2" with a noteID = 2  | - Note box display for Dec 5: "Note 2" <br> - db note table contains a singular Dec 5 entry containing the text "Note 2" with a noteID = 2  | None | 
+| 8 | - Select the date: 2026-dec-5 <br> - Replace the existing note box text with "Note 3" <br> - Click off of the note box | - Note box display for Dec 5: "Note 3" <br> - The note table db entry for Dec 5 is "Note 2" with noteID = 2 | - Note box display for Dec 5: "Note 3" <br> - The note table db entry for Dec 5 is "Note 2" with noteID = 2 | None | 
+| 9 | - Select the date: 2026-dec-6 <br> - Select the date: 2026-dec-5 <br> - Press the "Save Notes" button | - Note box display for Dec 5: "Note 2" <br> - There exists only one database entry for Dec 5 <br> - The note ID for Dec 5 = 3 | - Note box display for Dec 5: "Note 2" <br> - There exists only one database entry for Dec 5 <br> - The note ID for Dec 5 = 3  | Test 3 | 
 
+- Test 1: [AddNote_FirstNote_NoteInDbIsCorrect()](../../NoteTableTests.java#L60-L79)
+    - Verifies that the first note entered into the note table is added correctly. Makes sure the userId, noteText, and noteDate are all correct.
+- Test 2: [AddNote_DuplicateUserIdsDiffDay_TwoRowsInDb()](../../NoteTableTests.java#L150-L173)
+    - Verifies that the first and second notes entered into the note table are added correctly. Makes sure the userIds, noteTexts, and noteDates are all correct.
+- Test 3: [AddNote_NoteAlreadyExistsForThatDay_DbIsUpdated()](../../NoteTableTests.java#L108-L148)
+    - Verifies that a note gets replaced when being resaved and that its noteID increments.
 

@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.nio.file.Path;
+import java.time.LocalDate;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -69,18 +70,19 @@ class IntegrationTests {
         MockHttpSession session = new MockHttpSession();
         session.setAttribute("user", "integrationuser");
         CalendarController calendar = new CalendarController(userTable, databaseSetup);
+        String today = LocalDate.now().toString();
 
         CalendarController.CalendarTask task = calendar.createTask(
                 new CalendarController.CreateTaskRequest(
-                        "Read", null, "2026-12-01", "2026-12-03", "30 min", "Morning"),
+                        "Read", null, today, today, "30 min", "Morning"),
                 session);
-        calendar.updateCompletion(task.taskId(), "2026-12-03",
+        calendar.updateCompletion(task.taskId(), today,
                 new CalendarController.CompletionRequest(true), session);
         calendar.saveNote(
-                new CalendarController.SaveNoteRequest("2026-12-03", "Integration note"),
+                new CalendarController.SaveNoteRequest(today, "Integration note"),
                 session);
 
-        CalendarController.CalendarDay day = calendar.getDay("2026-12-03", session);
+        CalendarController.CalendarDay day = calendar.getDay(today, session);
         assertTrue(day.tasks().get(0).completed());
         assertEquals("Integration note", day.note());
 

@@ -26,6 +26,14 @@
 - 3.1 Solution 1
 - 3.2 Solution 2
 - 3.3 Final Solution
+  - 1.1.1 Components
+  - 1.1.2 Environmental, Societal, Safety, and Economic Considerations
+  - 1.1.3 Test Cases and Results
+  - 1.1.4 Limitations
+  - 3.3.1 Components
+  - 3.3.2 Environmental, Societal, Safety, and Economic Considerations
+  - 3.3.3 Test Cases and Results
+  - 3.3.4 Limitations
 
 ### 4 ...Team Work
 - 4.1 Meeting 1 : Brainstorming
@@ -207,6 +215,77 @@ Solution three allows for well defined units, reducing dependencies and therefor
 #### - Shared Data Layer  
 With the idea of a supporting database and the MVC architecture, Solution 3 decouples modules and allows for activity logging, achievements and analytics to be tested without involving each other.  
 
+### 3.3.1 Components
+
+The final Habit Tracker implementation is divided into the following components:
+
+| Component | Purpose | Testing method |
+|---|---|---|
+| Views and static resources | HTML, CSS, JavaScript, and Thymeleaf templates present sign-up, login, dashboard, calendar, profile, logout, and statistics interfaces. | Manual use-case and decision-table testing, together with controller and integration tests. |
+| Controllers | `AuthController`, `ProfileController`, `CalendarController`, and `StatisticsController` handle HTTP requests, validate input, manage sessions, and coordinate application behavior. | JUnit controller tests, boundary-value testing, equivalence-class testing, integration testing, and use-case testing. |
+| Authentication and account logic | `UserAuth` validates credentials and account requirements such as username, password, and email rules. | Boundary-value, equivalence-class, path, use-case, and controller tests. |
+| Models and table classes | `UserTable`, `TaskInfoTable`, `TaskLogTable`, and `NoteTable` provide database-backed create, read, update, and delete operations. | JUnit table tests, integration testing, decision-table testing, and database setup tests. |
+| Database layer | `DatabaseConfig`, `DatabaseSetup`, and SQLite store accounts, habits, completions, and notes while enforcing the application schema and relationships. | Database setup tests, integration tests, and cascaded-deletion tests. |
+| Statistics and logging | `StatisticsController` calculates streaks and completion statistics from habit and task-log data. | JUnit statistics tests, data-flow testing, equivalence-class testing, and integration testing. |
+
+```mermaid
+flowchart LR
+    U[User]
+    V[HTML, CSS, JavaScript, and Thymeleaf Views]
+    C[Spring MVC Controllers]
+    A[Authentication and Validation Logic]
+    P[Data and Persistence Table Classes]
+    D[(SQLite Database)]
+    S[Statistics and Task-Log Processing]
+
+    U -->|Browser requests and input| V
+    V -->|HTTP requests| C
+    C --> A
+    C --> P
+    C --> S
+    P --> D
+    S --> D
+    D -->|Stored data| P
+    D -->|Task and completion records| S
+    S -->|Calculated statistics| C
+    P -->|Models and responses| C
+    A -->|Validation and session results| C
+    C -->|Views and responses| V
+    V -->|Displayed result| U
+```
+
+**Fig. 1. Component connectivity and interaction of the Habit Tracker.**
+
+### 3.3.2 Environmental, Societal, Safety, and Economic Considerations
+
+The application is implemented as a free, locally deployable web service, avoiding mandatory paid infrastructure or subscriptions. Open-source libraries and SQLite reduce initial and operational costs, while efficient Java queries and small database records limit unnecessary resource use. The project uses optimized data processing and does not require continuous external AI or cloud services.
+
+The Habit Tracker supports society by helping users organize goals, track progress, and develop consistent habits. It is intended to be accessible, and it does not publicly share or sell user information.
+
+The design accounts for reliability and safety through server-side input validation, session checks, authentication, database constraints, uniqueness rules and deletion. Passwords and account information are not intended to be exposed to other users or other accounts. Security can be improved in future deployments through stronger session controls and protection against additional web vulnerabilities.
+
+### 3.3.3 Test Cases and Results
+
+The test suite includes JUnit unit, controller, database-table, integration, use-case, boundary-value, equivalence-class, path, data-flow, state-transition, and manual decision-table testing. Boundary-value tests cover minimum, nominal, maximum, and out-of-range inputs. Equivalence-class tests cover valid and invalid partitions for account, date, duration, and habit information. Integration and use-case tests execute workflows across controllers, services, and SQLite. Path and data-flow testing analyze control paths and definition-use relationships, while state-transition and decision-table techniques document login and calendar-note behavior.
+
+The tests are executed with Maven from the `habit-tracker` project directory using:
+
+```bash
+mvn test
+```
+
+The latest complete execution ran 194 tests: [INSERT DATA ABT THAT]
+
+The test suite produced individual Surefire XML and text reports under `target/surefire-reports`, and the individual Markdown documents record test requirements, cases, expected behavior, and available actual results.
+
+### 3.3.4 Limitations
+
+The artifact is currently intended for localhost deployment and does not provide a production hosting. SQLite is suitable for small-scale use but is less appropriate than a production database for large concurrent workloads. The application depends on the user's local environment and does not include a fully tested deployment or recovery process.
+
+Automated coverage is concentrated in Java JUnit tests, while browser presentation and some manual workflows require further cross-browser and user-interface testing. 
+
+Additional limitations include the absence of notifications,and potential for stronger security features such as password hashing and HTTPS in production. Future work should address these issues and improve error handling.
+
 # 4.	Team Work
 ## 4.1	...Meeting 1  
 
@@ -268,7 +347,7 @@ Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 | Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
 |  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
 
-## 4.6	...Meeting 7    
+## 4.7	...Meeting 7    
 
 Time: October 8, 2026 10:30 am to 11: 15 am  
 Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
@@ -278,9 +357,9 @@ Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 | Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
 |  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
 
-## 4.6	...Meeting 8    
+## 4.8	...Meeting 8    
 
-Time: October 8, 2026 10:30 am to 11: 15 am  
+Time: October 26, 2026 10:30 am to 11: 15 am  
 Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 | Team Member | Previous Task | Completion State | Next Task |
 |----------|----------|----------|----------|
@@ -288,9 +367,9 @@ Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 | Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
 |  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
 
-## 4.6	...Meeting 9    
+## 4.9	...Meeting 9    
 
-Time: October 26, 2026 2:00 pm to 2:30 pm  
+Time: November 29, 2026 2:00 pm to 2:30 pm  
 Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 | Team Member | Previous Task | Completion State | Next Task |
 |----------|----------|----------|----------|
@@ -298,15 +377,15 @@ Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 | Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
 |  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
 
-## 4.6	...Meeting 10    
+## 4.10	...Meeting 10    
 
-Time: October 29, 2026 10:30 am to 11: 15 am  
-Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
+Time: December 3, 2026 10:30 am to 11: 15 am  
+Agenda:  Final Test Push and GitHub Update
 | Team Member | Previous Task | Completion State | Next Task |
 |----------|----------|----------|----------|
-| Abrianna Primavera   | Create MVC Diagram | Complete  | -|
-| Bushra Alkhateeb | Create MVC Diagram  | Complete  | - |
-|  Deran Cross        |    Create MVC Diagram       | Complete         | - | 
+| Abrianna Primavera   | Push final changes to Github | Complete  | -|
+| Bushra Alkhateeb | Push final changes to Github  | Complete  | - |
+|  Deran Cross        |    Push final changes to Github       | Complete         | - | 
 
 # 5.	Project Management
 

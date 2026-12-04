@@ -12,8 +12,11 @@ It includes coverage for boundary values, equivalence classes, integration, use 
 
 ## Project Documents
 This folder contains pdf and docx versions of the following project management documents: 
-  - Business Case 
+  - Business Case
 
+## High Fidelity Prototype
+The Figma High Fidelity prototype of the application can be accessed at the following link: 
+[High Fidelity Prototype](https://www.figma.com/proto/O9YYC3B85oW6fJSNDea9H4/ense375_group-project-hifi_2026?node-id=0-1&t=OCAvxBFNsCLLZs8J-1)
 
 ## Deployment
 

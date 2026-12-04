@@ -170,7 +170,7 @@ Our knowledge regarding software and use of technology stacks will be a great co
 Solution 1 is a task tracker built with minimal features: users can add hobbies, mark daily completion, and view daily
 achievements. The layout relies on basic input validation and data storage. This prototype is simple and meets some feature requirements, but it is not very robust.  
   
-The reasons for not selecting this solution include the following  
+The reasons for not selecting this solution include the following : 
 
 #### - Boundary Value Testing  
 The design was not made with the idea of restricting input on time or hobbies  

@@ -19,9 +19,9 @@ The actions corresponding to each of the 9 rules must be validated for proper sy
 ## Setup
 Before following the tests below, ensure that the database is empty. Locate the .habittracker folder likely location in your home directory. Then, delete or relocate any existing habittracker.db files and re-run the application. A new habittracker.db file will be created in the same location. Open up and view this newly created .db file. This should only be done once before testing the first rule below.
 
-After ensuring the database is empty and running the application, locate the site's calendar page.\
+After ensuring the database is empty and running the application, locate the site's calendar page.
 
-Follow the rule validation in the order below.
+Follow the rule validation in the order below. Start at rule 1 and finish at rule 9.
 
 <br>
 

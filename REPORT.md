@@ -38,10 +38,12 @@
 - 4.4 Meeting 4 :  Discuss Possible Project Solutions
 - 4.5 Meeting 5 : Outline and Finalize Solutions
 - 4.6 Meeting 6 : Complete MVCs, Discuss Implementation and GitHub Update
-- 4.7 Meeting 7 : Complete MVCs, Discuss Implementation and GitHub Update
-- 4.8 Meeting 8 : Complete MVCs, Discuss Implementation and GitHub Update
-- 4.9 Meeting 9 : Complete MVCs, Discuss Implementation and GitHub Update
-- 4.10 Meeting 10 : Complete MVCs, Discuss Implementation and GitHub Update
+- 4.7 Meeting 7 : Allocate Implementation and Testing Tasks
+- 4.8 Meeting 8 : Discuss Application Front-End and Back-End Integration
+- 4.9 Meeting 9 : Complete Final Designs Using TDD
+- 4.10 Meeting 10 : Discuss and Assign Specific Tests
+- 4.11 Meeting 11 : Discuss and Assign Specific Tests
+- 4.12 Meeting 12 : Final Github Update
 
 ### 5 ...Project Management
 
@@ -171,7 +173,7 @@ achievements. The layout relies on basic input validation and data storage. This
 The reasons for not selecting this solution include the following  
 
 #### - Boundary Value Testing  
-The design was not made with the idea of restricting input on time, hobbies  
+The design was not made with the idea of restricting input on time or hobbies  
 
 #### - Unit testing is difficult  
 Due to the design simplicity, multiple sections, such as achievements, make unit testing difficult as their behaviours were too tightly depended on other sections of the design  
@@ -276,9 +278,7 @@ The tests are executed with Maven from the `habit-tracker` project directory usi
 mvn test
 ```
 
-The latest complete execution ran 194 tests: [INSERT DATA ABT THAT]
-
-The test suite produced individual Surefire XML and text reports under `target/surefire-reports`, and the individual Markdown documents record test requirements, cases, expected behavior, and available actual results.
+The latest complete execution ran 194 tests: By design, 192 tests passed and 2 Boundary Value tests failed. The test suite produced individual Surefire XML and text reports under `target/surefire-reports`, and the individual Markdown documents record test requirements, cases, expected behavior, and available actual results.
 
 ### 3.3.4 Limitations
 
@@ -286,7 +286,7 @@ The artifact is currently intended for localhost deployment and does not provide
 
 Automated coverage is concentrated in Java JUnit tests, while browser presentation and some manual workflows require further cross-browser and user-interface testing. 
 
-Additional limitations include the absence of notifications,and potential for stronger security features such as password hashing and HTTPS in production. Future work should address these issues and improve error handling.
+Additional limitations include the absence of notifications,and potential for stronger security features such as HTTPS in production. Future work should address these issues and improve error handling.
 
 # 4.	Team Work
 ## 4.1	...Meeting 1  
@@ -349,55 +349,65 @@ Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 | Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
 |  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
 
-## 4.7	...Meeting 7    
+## 4.6	...Meeting 7    
 
-Time: November 16, 2026 10:00 am to 11: 15 am  
-Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
+Time: October 16, 2026 10:30 am to 11: 15 am  
+Agenda:  Allocate Implementation and Testing Tasks
 | Team Member | Previous Task | Completion State | Next Task |
 |----------|----------|----------|----------|
-| Abrianna Primavera   | Complete Figma Design | In Progress  | Final Design Implementation and Testing |
-| Bushra Alkhateeb | Recreate UI  | In Progress  | Final Design Implementation and Testing |
-|  Deran Cross        |  Recreate UI | In Progress| Final Design Implementation and Testing | 
+| Abrianna Primavera   | Final Design Implementation and Testing | In Progress  | Complete Hi-Fi Prototype  |
+| Bushra Alkhateeb | Final Design Implementation and Testing | In Progress  | Recreate Views, Controllers and Respective Tests  |
+|  Deran Cross        |    Final Design Implementation and Testing      | In Progress         | Recreate Views, Controllers and Respective Tests   | 
 
 ## 4.7	...Meeting 8    
 
-Time: November 16, 2026 10:00 am to 11: 15 am  
-Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
+Time: November 8, 2026 6:30 pm to 6:45 pmm  
+Agenda:  Discuss Application Front-End and Back-End Integration
 | Team Member | Previous Task | Completion State | Next Task |
 |----------|----------|----------|----------|
-| Abrianna Primavera   | Complete Figma Design | In Progress  | Final Design Implementation and Testing |
-| Bushra Alkhateeb | Recreate UI  | In Progress  | Final Design Implementation and Testing |
-|  Deran Cross        |  Recreate UI | In Progress| Final Design Implementation and Testing |
+| Abrianna Primavera   | Complete Hi-Fi Prototype |Complete | Code Application Models and Respective Tests |
+| Bushra Alkhateeb | Recreate Views, Controllers and Respective Tests | In Progress  | Recreate Views, Controllers and Respective Tests |
+|  Deran Cross        | Recreate Views, Controllers and Respective Tests | In Progress| Recreate Views, Controllers and Respective Tests | 
 
-## 4.8	...Meeting 9    
+## 4.7	...Meeting 9    
+
+Time: November 16, 2026 10:00 am to 11: 15 am  
+Agenda:  Complete Final Design Using TDD
+| Team Member | Previous Task | Completion State | Next Task |
+|----------|----------|----------|----------|
+| Abrianna Primavera   | Code Application Models and Respective Tests | In Progress  |Code Application Models and Respective Tests  |
+| Bushra Alkhateeb | Recreate Views, Controllers and Respective Tests  | In Progress  | Recreate Views, Controllers and Respective Tests |
+|  Deran Cross        | Recreate Views, Controllers and Respective Tests | In Progress| Recreate Views, Controllers and Respective Tests |
+
+## 4.8	...Meeting 10    
 
 Time: November 27, 2026 2:00 pm to 2:30 pm  
-Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
+Agenda:  Discuss and Assign Specific Tests
 | Team Member | Previous Task | Completion State | Next Task |
 |----------|----------|----------|----------|
-| Abrianna Primavera   | Create MVC Diagram | Complete  | Final Design Implementation and Testing |
-| Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
-|  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
+| Abrianna Primavera   |Code Application Models and Respective Tests | Complete  | Implement Data Flow, Decisions Table Testing |
+| Bushra Alkhateeb |Recreate Views, Controllers and Respective Tests | Complete  |Implement Path, Boundary Value, State Transition Testing |
+|  Deran Cross        |   Recreate Views, Controllers and Respective Tests      | Complete         | Implement Use Case, Integration and Equivalence Class Testing | 
 
-## 4.9	...Meeting 10   
+## 4.9	...Meeting 11   
 
 Time: November 29, 2026 2:00 pm to 2:30 pm  
-Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
+Agenda:  Discuss and Complete Specific Tests
 | Team Member | Previous Task | Completion State | Next Task |
 |----------|----------|----------|----------|
-| Abrianna Primavera   | Create MVC Diagram | Complete  | Final Design Implementation and Testing |
-| Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
-|  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
+| Abrianna Primavera   | Implement Data Flow, Decisions Table Testing | In Progress | Final Design Implementation and Testing |
+| Bushra Alkhateeb | Implement Path, Boundary Value, State Transition Testing | In Progress  | Final Design Implementation and Testing |
+|  Deran Cross        |    Implement Use Case, Integration and Equivalence Class Testing    | In Progress  | Final Design Implementation and Testing | 
 
-## 4.10	...Meeting 11    
+## 4.10	...Meeting 12    
 
 Time: December 3, 2026 10:30 am to 11: 15 am  
-Agenda:  Final Test Push and GitHub Update
-| Team Member | Previous Task | Completion State | Next Task |
+Agenda:  Final GitHub Update
+| Team Member | Previous Task | Completion State |
 |----------|----------|----------|----------|
-| Abrianna Primavera   | Push final changes to Github | Complete  | -|
-| Bushra Alkhateeb | Push final changes to Github  | Complete  | - |
-|  Deran Cross        |    Push final changes to Github       | Complete         | - | 
+| Abrianna Primavera   | Final Design Implementation and Testing | Complete  |
+| Bushra Alkhateeb | Final Design Implementation and Testing  | Complete  |
+|  Deran Cross        |    Final Design Implementation and Testing      | Complete  | 
 
 # 5.	Project Management
 
@@ -407,7 +417,7 @@ Here is a link to our Gantt Chart which showcases the progress of our work:(http
 
 The project achieved the main design function of providing a complete habit-tracking workflow: users can register and authenticate, manage profile information, create and edit habits, track completions and notes on a calendar, and view progress statistics. The MVC architecture and the use of SQLite provide an implementation that separates application behavior from database operations and user interfaces. Testing requirements were addressed through JUnit unit, integration, and use-case tests, as well as boundary-value, equivalence-class, path, data-flow, state transition and decision-table coverage.
 
-The solution is limited by its localhost deployment, SQLite-based local storage, and the current scope of automated and manual testing. Future improvements should include deployment with a production database and secure remote hosting, stronger security and recovery mechanisms, reminders and notifications, mobile or responsive enhancements, and accessibility improvements. Additional automated testing for concurrency, larger datasets, failed database connections, and browser compatibility would further validate reliability and usability.
+The solution is limited by its localhost deployment, SQLite-based local storage, and the current scope of automated and manual testing. Future improvements should include deployment with  secure remote hosting, stronger security and recovery mechanisms, notifications and accessibility improvements. Additional automated testing for larger datasets could also further validate reliability and usability.
 
 # 7. Appendix
 

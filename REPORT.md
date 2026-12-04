@@ -42,7 +42,7 @@
 - 4.8 Meeting 8 : Discuss Application Front-End and Back-End Integration
 - 4.9 Meeting 9 : Complete Final Designs Using TDD
 - 4.10 Meeting 10 : Discuss and Assign Specific Tests
-- 4.11 Meeting 11 : Discuss and Assign Specific Tests
+- 4.11 Meeting 11 : Discuss and Complete Specific Tests
 - 4.12 Meeting 12 : Final Github Update
 
 ### 5 ...Project Management
@@ -404,7 +404,7 @@ Agenda:  Discuss and Complete Specific Tests
 Time: December 3, 2026 10:30 am to 11: 15 am  
 Agenda:  Final GitHub Update
 | Team Member | Previous Task | Completion State |
-|----------|----------|----------|----------|
+|----------|----------|----------|
 | Abrianna Primavera   | Final Design Implementation and Testing | Complete  |
 | Bushra Alkhateeb | Final Design Implementation and Testing  | Complete  |
 |  Deran Cross        |    Final Design Implementation and Testing      | Complete  | 

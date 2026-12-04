@@ -61,7 +61,6 @@ The [Tests folder](Codebase/habit-tracker/src/test/java/com/example/Tests) conta
 - [DecisionTableTesting.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DecisionTableTesting.md) — documents decision-table rules and manual validation cases for calendar notes.
 - [UseCaseCoverage.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/UseCaseCoverage.md) — documents end-to-end account, profile, calendar, and statistics use cases.
 - [PathTesting.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/PathTesting.md) — documents signup control-flow paths and prime paths.
-- [PathTesting.png](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/PathTesting.png) — shows the signup function control-flow graph.
 - [StateTransitionTest.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/StateTransitionTest.md) — documents login state transitions in terms of user input and system response.
 - [StateTransition.png](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/StateTransition.png) — shows the state transition graph for login method.
 - [PathTesting.png](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/PathTesting.png) — shows the signup function control-flow graph.

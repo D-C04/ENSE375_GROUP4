@@ -63,7 +63,7 @@ The [Tests folder](Codebase/habit-tracker/src/test/java/com/example/Tests) conta
 - [PathTesting.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/PathTesting.md) — documents signup control-flow paths and prime paths.
 - [PathTesting.png](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/PathTesting.png) — shows the signup function control-flow graph.
 - [StateTransitionTest.md](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/StateTransitionTest.md) — documents login state transitions in terms of user input and system response.
-- [StateTransition.png](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/StateTransition.png) — shows the state transition graph for login method.
+- [StateTransition.png](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/StateTransition.png) — shows the state transition graph for login method.
 - [PathTesting.png](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/PathTesting.png) — shows the signup function control-flow graph.
 - [data-flow-CFG.jpg](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/data-flow-CFG.jpg) — shows the control-flow graph for the statistics streak calculation.
 - [descision-table.jpg](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/descision-table.jpg) — shows the conditions and actions for calendar note decision-table testing.

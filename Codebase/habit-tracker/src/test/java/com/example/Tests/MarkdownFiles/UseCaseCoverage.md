@@ -96,3 +96,12 @@ These controller tests cover individual user interactions against the test datab
 | View/edit a profile, validate and update details, delete an account, and log out | [Profile controller actions](../../../../../../../src/main/java/com/example/ProfileController.java#L29-L169) | [Profile controller use cases](../../../../../../../src/test/java/com/example/ProfileControllerTests.java#L36-L160) |
 | Add, complete, and view a habit with its note; manage its date range and deletion | [Calendar day and task actions](../../../../../../../src/main/java/com/example/CalendarController.java#L84-L224) | [Calendar controller use cases](../../../../../../../src/test/java/com/example/CalendarControllerTests.java#L38-L112) |
 | Review daily completion, streak, and active-task frequencies | [Statistics calculation](../../../../../../../src/main/java/com/example/StatisticsController.java#L35-L99) | [Statistics calculation use case](../../../../../../../src/test/java/com/example/StatisticsControllerTests.java#L42-L72) |
+
+## Expected and actual execution results
+
+| Test case | Expected result | Actual result | Status |
+|---|---|---|---|
+| `accountUseCaseRegistersLogsInAndLogsOut` | Sign-up redirects to the login registration state, login opens the dashboard and sets the session user, and logout invalidates the session. | Registration returned `redirect:/login?registered`; login returned `redirect:/dashboard`; the session contained `usecaser`; logout returned `redirect:/login?logout` and invalidated the session. | Passed |
+| `profileUseCaseViewsUpdatesAndDeletesAnAccount` | The profile loads, valid details update the user record, account deletion removes the account, and the session is invalidated. | The profile returned `Profile`; the email changed to `updated@example.com`; deletion returned `redirect:/login?deleted`; the account was deleted and the session was invalidated. | Passed |
+| `calendarUseCaseCreatesEditsCompletesAndDeletesHabit` | Creating a habit succeeds, completion and note values are stored and retrieved, and deleting the habit removes it from the selected day. | A task named `Read` was created; the day showed the task as completed with the note `Finished a chapter.`; deletion left the selected day without tasks. | Passed |
+| `statisticsUseCaseReportsCompletionAfterHabitsAreLogged` | After one logged completion, statistics report a streak of 1 and include the active task. | Statistics returned `completedAllTasksStreak() == 1` and one active task. | Passed |

@@ -22,3 +22,11 @@ These tests exercise components together with the real SQLite test database, alt
 | Task creation, uniqueness, and user scoping work through the task table | [Task persistence](../../../../../../../src/main/java/com/example/TaskInfoTable.java#L42-L62) | [Task info table/database tests](../../../../../../../src/test/java/com/example/TaskInfoTableTests.java#L48-L168) |
 | Task completion logs persist and are queried by task/date/user | [Task log persistence and queries](../../../../../../../src/main/java/com/example/TaskLogTable.java#L38-L205) | [Task log table/database tests](../../../../../../../src/test/java/com/example/TaskLogTableTests.java#L46-L337) |
 | User CRUD and lookup methods persist and return database state | [User table operations](../../../../../../../src/main/java/com/example/UserTable.java#L34-L109) | [User table/database tests](../../../../../../../src/test/java/com/example/UserTableTests.java#L44-L395) |
+
+## Expected and actual execution results
+
+| Test case | Expected result | Actual result | Status |
+|---|---|---|---|
+| `signupLoginProfileAndDeleteWorkAcrossControllerAndDatabaseLayers` | Sign-up, login, profile update, password change, and account deletion work across controllers and the SQLite user table. | Registration and login redirects matched; login succeeded case-insensitively; old credentials were rejected and new credentials were accepted; profile deletion removed the user and invalidated the session. | Passed |
+| `calendarTaskCompletionNoteAndStatisticsShareDatabaseState` | A calendar-created task, completion, and note are persisted and visible to calendar and statistics components. | The persisted day showed the task completed and the integration note; statistics showed one active task with `morning` as the time of day. | Passed |
+| `deletingUserCascadesToTasksLogsAndNotes` | Deleting a user removes the associated user data and cascades through task, completion-log, and note records. | Account deletion returned `redirect:/login?deleted`, removed the user record, and the task query for the removed user found no task data. | Passed |

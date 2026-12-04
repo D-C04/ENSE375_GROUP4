@@ -48,3 +48,15 @@ These related tests exercise validation and database-backed partitions outside t
 | Duplicate task name for the same user vs same task name for different users | [Task insert and uniqueness](../../../../../../../src/main/java/com/example/TaskInfoTable.java#L42-L62) | [Task key classes](../../../../../../../src/test/java/com/example/TaskInfoTableTests.java#L92-L125) |
 | Existing vs absent note; same user/date replacement vs different user/date records | [Note insert and lookup](../../../../../../../src/main/java/com/example/NoteTable.java#L36-L94) | [Note key and lookup classes](../../../../../../../src/test/java/com/example/NoteTableTests.java#L82-L149), [lookup results](../../../../../../../src/test/java/com/example/NoteTableTests.java#L248-L337) |
 | Existing vs absent task-log key; same user/task/date replacement vs distinct dates or users | [Task-log insert](../../../../../../../src/main/java/com/example/TaskLogTable.java#L38-L60) | [Task-log key classes](../../../../../../../src/test/java/com/example/TaskLogTableTests.java#L98-L173) |
+
+## Expected and actual execution results
+
+| Test case or parameterized group | Expected result | Actual result | Status |
+|---|---|---|---|
+| `signUpRejectsNullEmptyOrShortUsernames` | Null, empty, blank, and short usernames are rejected. | All parameterized username values were rejected by `UserAuth.signUp`. | Passed |
+| `signUpUsernameBoundaryAcceptsExactlyEightCharacters` | An eight-character username is accepted when the remaining sign-up fields are valid. | Sign-up with `eightxxx` and valid email/password returned success. | Passed |
+| `signUpRejectsInvalidEmailClasses` | Addresses missing required components or containing whitespace are rejected. | All four malformed email parameter values were rejected. | Passed |
+| `signUpRejectsNullEmptyOrShortPasswords` | Null, blank, and passwords shorter than eight characters are rejected. | All parameterized password values were rejected. | Passed |
+| `profileUsernameBoundaryAndPasswordBoundaryAreValidated` | Short usernames and passwords redirect with validation errors; valid eight-character values update successfully. | Short username and password updates redirected to an edit-details error; the valid update returned `redirect:/profile`. | Passed |
+| `calendarRejectsInvalidDurationEquivalenceClasses` | Zero, negative, nonnumeric, unsupported-unit, and unitless durations throw a `ResponseStatusException`. | All five duration parameter values threw `ResponseStatusException`. | Passed |
+| `calendarRejectsEndBeforeStartAndInvalidDateClasses` | A reversed range or impossible date throws a `ResponseStatusException`. | Both the reversed date range and `2026-02-30` threw `ResponseStatusException`. | Passed |

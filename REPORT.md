@@ -13,47 +13,47 @@
 
 ## Table of Contents
 
-### 1 ...Introduction
+### [1 ... Introduction](#1-introduction)
 
-### 2 ...Design Problem
-- 2.1 Problem Definition
-- 2.2 Design Requirements  
-  - 2.2.1 Functions
-  - 2.2.2 Objectives
-  - 2.2.3 Constraints
+### [2 ... Design Problem](#2-design-problem)
+- [2.1 Problem Definition](#21-problem-definition)
+- [2.2 Design Requirements](#22-design-requirements)
+  - [2.2.1 Functions](#221-functions)
+  - [2.2.2 Objectives](#222-objectives-5-ws)
+  - [2.2.3 Constraints](#223-constraints)
  
-### 3 ... Solution
-- 3.1 Solution 1
-- 3.2 Solution 2
-- 3.3 Final Solution
-  - 3.3.1 Components
-  - 3.3.2 Environmental, Societal, Safety, and Economic Considerations
-  - 3.3.3 Test Cases and Results
-  - 3.3.4 Limitations
+### [3 ... Solution](#3-solution)
+- [3.1 Solution 1](#31--solution-1)
+- [3.2 Solution 2](#32--solution-2)
+- [3.3 Final Solution](#33--final-solution)
+  - [3.3.1 Components](#331-components)
+  - [3.3.2 Environmental, Societal, Safety, and Economic Considerations](#332-environmental-societal-safety-and-economic-considerations)
+  - [3.3.3 Test Cases and Results](#333-test-cases-and-results)
+  - [3.3.4 Limitations](#334-limitations)
 
-### 4 ...Team Work
-- 4.1 Meeting 1 : Brainstorming
-- 4.2 Meeting 2 : Problem Definition
-- 4.3 Meeting 3 : Project Functions, Objectives and Constraints
-- 4.4 Meeting 4 :  Discuss Possible Project Solutions
-- 4.5 Meeting 5 : Outline and Finalize Solutions
-- 4.6 Meeting 6 : Complete MVCs, Discuss Implementation and GitHub Update
-- 4.7 Meeting 7 : Allocate Implementation and Testing Tasks
-- 4.8 Meeting 8 : Discuss Application Front-End and Back-End Integration
-- 4.9 Meeting 9 : Complete Final Designs Using TDD
-- 4.10 Meeting 10 : Discuss and Assign Specific Tests
-- 4.11 Meeting 11 : Discuss and Complete Specific Tests
-- 4.12 Meeting 12 : Final Github Update
+### [4 ... Team Work](#4-team-work)
+- [4.1 Meeting 1 : Brainstorming](#41---meeting-1)
+- [4.2 Meeting 2 : Problem Definition](#42---meeting-2)
+- [4.3 Meeting 3 : Project Functions, Objectives and Constraints](#43---meeting-3)
+- [4.4 Meeting 4 : Discuss Possible Project Solutions](#44---meeting-4)
+- [4.5 Meeting 5 : Outline and Finalize Solutions](#45---meeting-5)
+- [4.6 Meeting 6 : Complete MVCs, Discuss Implementation and GitHub Update](#46---meeting-6)
+- [4.7 Meeting 7 : Allocate Implementation and Testing Tasks](#46---meeting-7)
+- [4.8 Meeting 8 : Discuss Application Front-End and Back-End Integration](#47---meeting-8)
+- [4.9 Meeting 9 : Complete Final Designs Using TDD](#47---meeting-9)
+- [4.10 Meeting 10 : Discuss and Assign Specific Tests](#48---meeting-10)
+- [4.11 Meeting 11 : Discuss and Complete Specific Tests](#49---meeting-11)
+- [4.12 Meeting 12 : Final GitHub Update](#410---meeting-12)
 
-### 5 ...Project Management
+### [5 ... Project Management](#5-project-management)
 
-### 6 ...Conclusion and Future Work
+### [6 ... Conclusion and Future Work](#6-conclusion-and-future-work)
  
-### 7 ...Appendix
-- A. Project Management Documents
-- B. Design Solutions
-- C. Testing Documentation
-- D. Testing Diagrams
+### [7 ... Appendix](#7-appendix)
+- [A. Project Management Documents](#a-project-management-documents)
+- [B. Design Solutions](#b-design-solutions)
+- [C. Testing Documentation](#c-testing-documentation)
+- [D. Testing Diagrams](#d-testing-diagrams)
 
 # 1. Introduction
 
@@ -289,7 +289,7 @@ Automated coverage is concentrated in Java JUnit tests, while browser presentati
 Additional limitations include the absence of notifications,and potential for stronger security features such as HTTPS in production. Future work should address these issues and improve error handling.
 
 # 4.	Team Work
-## 4.1	...Meeting 1  
+## 4.1	- Meeting 1  
 
 Time: September 10, 2026,  3:00 pm to 3:45 pm  
 Agenda: Project Brainstorming
@@ -299,7 +299,7 @@ Agenda: Project Brainstorming
 | Bushra Alkhateeb | NA  | NA  | Create a suitable problem definition |
 |  Deran Cross        |   NA       |  NA        |    Create a suitable problem definition      |
 
-## 4.2	...Meeting 2  
+## 4.2	- Meeting 2  
 
 Time: September 15, 2026, 3:45 pm to 4:20 pm  
 Agenda: Problem Defintion
@@ -309,7 +309,7 @@ Agenda: Problem Defintion
 | Bushra Alkhateeb | Create a suitable problem definition | Complete  | Define project objectives |
 |  Deran Cross        |    Create a suitable problem definition      | Complete         |  Define project constraints       |
 
-## 4.3	...Meeting 3  
+## 4.3	- Meeting 3  
 
 Time: September 23, 2026, 3:45 pm to 4:20 pm  
 Agenda: Discuss project functions, objectives and constraints
@@ -319,7 +319,7 @@ Agenda: Discuss project functions, objectives and constraints
 | Bushra Alkhateeb | Define project objectives | Complete  | Brainstorm solutions |
 |  Deran Cross        |    Define project constraints       | Complete         | Brainstorm solutions |
 
-## 4.4	...Meeting 4  
+## 4.4	- Meeting 4  
 
 Time: October 2, 2026, 3:30 pm to 4:30 pm  
 Agenda: Discuss possible project solutions
@@ -329,7 +329,7 @@ Agenda: Discuss possible project solutions
 | Bushra Alkhateeb | Brainstorm solutions | Complete  | Create UML Class Diagrams for Solutions |
 |  Deran Cross        |    Brainstorm solutions       | Complete         | Define Solution Testing Deficiencies |
 
-## 4.5	...Meeting 5  
+## 4.5	- Meeting 5  
 
 Time: October 7, 2026, 1:00 pm to 2:15 pm  
 Agenda: Outline and Finalize Solutions
@@ -339,7 +339,7 @@ Agenda: Outline and Finalize Solutions
 | Bushra Alkhateeb | Create UML Class Diagrams for Solutions | Complete  | Create MVC Diagram |
 |  Deran Cross        |    Define Solution Testing Deficiencies      | Complete        | Create MVC Diagram |  
 
-## 4.6	...Meeting 6    
+## 4.6	- Meeting 6    
 
 Time: October 8, 2026 10:30 am to 11: 15 am  
 Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
@@ -349,7 +349,7 @@ Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 | Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
 |  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
 
-## 4.6	...Meeting 7    
+## 4.6	- Meeting 7    
 
 Time: October 16, 2026 10:30 am to 11: 15 am  
 Agenda:  Allocate Implementation and Testing Tasks
@@ -359,7 +359,7 @@ Agenda:  Allocate Implementation and Testing Tasks
 | Bushra Alkhateeb | Final Design Implementation and Testing | In Progress  | Recreate Views, Controllers and Respective Tests  |
 |  Deran Cross        |    Final Design Implementation and Testing      | In Progress         | Recreate Views, Controllers and Respective Tests   | 
 
-## 4.7	...Meeting 8    
+## 4.7	- Meeting 8    
 
 Time: November 8, 2026 6:30 pm to 6:45 pmm  
 Agenda:  Discuss Application Front-End and Back-End Integration
@@ -369,7 +369,7 @@ Agenda:  Discuss Application Front-End and Back-End Integration
 | Bushra Alkhateeb | Recreate Views, Controllers and Respective Tests | In Progress  | Recreate Views, Controllers and Respective Tests |
 |  Deran Cross        | Recreate Views, Controllers and Respective Tests | In Progress| Recreate Views, Controllers and Respective Tests | 
 
-## 4.7	...Meeting 9    
+## 4.7	- Meeting 9    
 
 Time: November 16, 2026 10:00 am to 11: 15 am  
 Agenda:  Complete Final Design Using TDD
@@ -379,7 +379,7 @@ Agenda:  Complete Final Design Using TDD
 | Bushra Alkhateeb | Recreate Views, Controllers and Respective Tests  | In Progress  | Recreate Views, Controllers and Respective Tests |
 |  Deran Cross        | Recreate Views, Controllers and Respective Tests | In Progress| Recreate Views, Controllers and Respective Tests |
 
-## 4.8	...Meeting 10    
+## 4.8	- Meeting 10    
 
 Time: November 27, 2026 2:00 pm to 2:30 pm  
 Agenda:  Discuss and Assign Specific Tests
@@ -389,7 +389,7 @@ Agenda:  Discuss and Assign Specific Tests
 | Bushra Alkhateeb |Recreate Views, Controllers and Respective Tests | Complete  |Implement Path, Boundary Value, State Transition Testing |
 |  Deran Cross        |   Recreate Views, Controllers and Respective Tests      | Complete         | Implement Use Case, Integration and Equivalence Class Testing | 
 
-## 4.9	...Meeting 11   
+## 4.9	- Meeting 11   
 
 Time: November 29, 2026 2:00 pm to 2:30 pm  
 Agenda:  Discuss and Complete Specific Tests
@@ -399,7 +399,7 @@ Agenda:  Discuss and Complete Specific Tests
 | Bushra Alkhateeb | Implement Path, Boundary Value, State Transition Testing | In Progress  | Final Design Implementation and Testing |
 |  Deran Cross        |    Implement Use Case, Integration and Equivalence Class Testing    | In Progress  | Final Design Implementation and Testing | 
 
-## 4.10	...Meeting 12    
+## 4.10	- Meeting 12    
 
 Time: December 3, 2026 10:30 am to 11: 15 am  
 Agenda:  Final GitHub Update

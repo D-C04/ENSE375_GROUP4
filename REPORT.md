@@ -266,7 +266,47 @@ Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
 |----------|----------|----------|----------|
 | Abrianna Primavera   | Create MVC Diagram | Complete  | Final Design Implementation and Testing |
 | Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
-|  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing |  
+|  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
+
+## 4.6	...Meeting 7    
+
+Time: October 8, 2026 10:30 am to 11: 15 am  
+Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
+| Team Member | Previous Task | Completion State | Next Task |
+|----------|----------|----------|----------|
+| Abrianna Primavera   | Create MVC Diagram | Complete  | Final Design Implementation and Testing |
+| Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
+|  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
+
+## 4.6	...Meeting 8    
+
+Time: October 8, 2026 10:30 am to 11: 15 am  
+Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
+| Team Member | Previous Task | Completion State | Next Task |
+|----------|----------|----------|----------|
+| Abrianna Primavera   | Create MVC Diagram | Complete  | Final Design Implementation and Testing |
+| Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
+|  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
+
+## 4.6	...Meeting 9    
+
+Time: October 26, 2026 2:00 pm to 2:30 pm  
+Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
+| Team Member | Previous Task | Completion State | Next Task |
+|----------|----------|----------|----------|
+| Abrianna Primavera   | Create MVC Diagram | Complete  | Final Design Implementation and Testing |
+| Bushra Alkhateeb | Create MVC Diagram  | Complete  | Final Design Implementation and Testing |
+|  Deran Cross        |    Create MVC Diagram       | Complete         | Final Design Implementation and Testing | 
+
+## 4.6	...Meeting 10    
+
+Time: October 29, 2026 10:30 am to 11: 15 am  
+Agenda:  Complete MVCs, Discuss Implementation and GitHub Update
+| Team Member | Previous Task | Completion State | Next Task |
+|----------|----------|----------|----------|
+| Abrianna Primavera   | Create MVC Diagram | Complete  | -|
+| Bushra Alkhateeb | Create MVC Diagram  | Complete  | - |
+|  Deran Cross        |    Create MVC Diagram       | Complete         | - | 
 
 # 5.	Project Management
 

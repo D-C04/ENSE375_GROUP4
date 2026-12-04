@@ -39,11 +39,11 @@
 
 ### 6 ...Conclusion and Future Work
  
-### 7 ...References
-•	Use the IEEE reference style.
-•	Do not put any reference if it is not cited in the text. 
-
-### 8 ...Apendix
+### 7 ...Appendix
+- A. Project Management Documents
+- B. Design Solutions
+- C. Testing Documentation
+- D. Testing Diagrams
 
 # 1. Introduction
 
@@ -317,3 +317,34 @@ Here is a link to our Gantt Chart which showcases the progress of our work:(http
 The project achieved the main design function of providing a complete habit-tracking workflow: users can register and authenticate, manage profile information, create and edit habits, track completions and notes on a calendar, and view progress statistics. The MVC architecture and the use of SQLite provide an implementation that separates application behavior from database operations and user interfaces. Testing requirements were addressed through JUnit unit, integration, and use-case tests, as well as boundary-value, equivalence-class, path, data-flow, state transition and decision-table coverage.
 
 The solution is limited by its localhost deployment, SQLite-based local storage, and the current scope of automated and manual testing. Future improvements should include deployment with a production database and secure remote hosting, stronger security and recovery mechanisms, reminders and notifications, mobile or responsive enhancements, and accessibility improvements. Additional automated testing for concurrency, larger datasets, failed database connections, and browser compatibility would further validate reliability and usability.
+
+# 7. Appendix
+
+## A. Project Management Documents
+
+- [Business Case (PDF)](Project%20Documents/Business%20Case.pdf) - summarizes the project rationale, benefits, stakeholders, and management context.
+- [Business Case (DOCX)](Project%20Documents/Business%20Case.docx) - editable version of the business case.
+- [Gantt Chart](https://1drv.ms/x/c/2547ef4451b03ad2/IQB8uDNAQz0YT7Q_k9PeiQKWARacsVqA9pwwGyO-VtNzUmY?e=3EBakP) - shows the project schedule and progress of the team's work.
+
+## B. Design Solutions
+
+- Solution 1 and Solution 2 provide the earlier task-tracker concepts and testing deficiencies described in Section 3.
+- The final MVC solution shown in Section 3.3 separates the application's views, controllers, and database-backed models.
+
+## C. Testing Documentation
+
+- [Testing overview](TESTING.md) - lists the JUnit test sources and testing technique documentation.
+- [Boundary-value analysis](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/BoundaryValueAnalysis.md) - documents boundary requirements and test cases.
+- [Equivalence-class coverage](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/EquivalenceClassCoverage.md) - documents valid and invalid input partitions.
+- [Integration coverage](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/IntegrationCoverage.md) - documents interactions among application components and the database.
+- [Use-case coverage](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/UseCaseCoverage.md) - documents complete user workflows.
+- [Path testing](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/PathTesting.md) - documents signup control-flow paths.
+- [Data-flow testing](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DataFlowTesting.md) - documents definition-use coverage for streak calculation.
+- [Decision-table testing](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DecisionTableTesting.md) - documents calendar note rules and validation cases.
+
+## D. Testing Diagrams
+
+- [Path-testing control-flow diagram](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/PathTesting.png)
+- [Data-flow control-flow diagram](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/data-flow-CFG.jpg)
+- [Decision-table diagram](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/descision-table.jpg)
+- [State-transition diagram](Codebase/habit-tracker/src/test/java/com/example/Tests/MarkdownFiles/DiagramsAndTables/StateTransition.png)

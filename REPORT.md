@@ -411,7 +411,7 @@ Agenda:  Final GitHub Update
 
 # 5.	Project Management
 
-Here is a link to our Gantt Chart which showcases the progress of our work:(https://1drv.ms/x/c/2547ef4451b03ad2/IQB8uDNAQz0YT7Q_k9PeiQKWARacsVqA9pwwGyO-VtNzUmY?e=3EBakP)
+Here is a link to our Gantt Chart which showcases the progress of our work:([Group 4 Gantt Chart](https://1drv.ms/x/c/59e03bc1fa7603a2/IQAmLRpqLH-jRZigBvyOISodAQIENSjJgxLMX-ImLaEf1ew?e=3y24NP))
 
 # 6. Conclusion and Future Work
 

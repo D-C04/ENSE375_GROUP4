@@ -9,6 +9,8 @@ It provides the project context and describes the selected solution and developm
 The [testing documentation](TESTING.md) describes the application's test sources and the testing techniques used to validate it.
 It includes coverage for boundary values, equivalence classes, integration, use cases, paths, data flow, state transition and decision-table testing.
 
+## Project Presentation:
+To access the project recorded presentation view the following video:[![Project Presentation](https://youtube.com)](https://youtu.be/637Ny9dhGBg?si=UPBuA5ghAcAgLGUw)
 
 ## Project Documents
 This folder contains pdf and docx versions of the following project management documents: 
